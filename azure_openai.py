@@ -80,6 +80,26 @@ _RESPONSE_SCHEMA = {
 }
 
 
+def _strictify(schema):
+    """OpenAI 'strict' structured-output talabiga moslaydi: har bir `object`ga
+    `additionalProperties: false` qo'shadi va barcha propertylarni `required`
+    qiladi. Shu tufayli chaqiruvchilar Gemini bilan BIR XIL "oddiy" sxemani
+    yozib, uni ikkala provayderda ham ishlata oladi (faqat `response_schema`
+    berilganda ishlaydi — standart speaking sxemasi allaqachon strict)."""
+    if not isinstance(schema, dict):
+        return schema
+    schema = dict(schema)
+    if schema.get("type") == "object" and "properties" in schema:
+        schema["properties"] = {
+            k: _strictify(v) for k, v in schema["properties"].items()
+        }
+        schema["additionalProperties"] = False
+        schema["required"] = list(schema["properties"].keys())
+    elif schema.get("type") == "array" and "items" in schema:
+        schema["items"] = _strictify(schema["items"])
+    return schema
+
+
 def _to_openai_messages(system_instruction: str, contents: list) -> list:
     """Gemini formatidagi `contents` ni OpenAI `messages` ga o'giradi.
 
@@ -99,15 +119,23 @@ def _to_openai_messages(system_instruction: str, contents: list) -> list:
     return messages
 
 
-def generate_chat(system_instruction: str, contents: list, preferred_model=None) -> dict:
+def generate_chat(
+    system_instruction: str,
+    contents: list,
+    preferred_model=None,
+    response_schema: dict = None,
+    schema_name: str = "speaking_reply",
+) -> dict:
     """Azure OpenAI'ga structured-output bilan so'rov yuboradi.
 
     `preferred_model` E'TIBORGA OLINMAYDI — Azure'da model = DEPLOYMENT nomi
     (env'dan olinadi). Tariflar uchun alohida deployment qo'shilsa, shu yerda
     kengaytiriladi.
 
-    Qaytadi: {reply, corrections, target_words_used_by_user,
-              target_words_introduced}. Xato bo'lsa AzureOpenAIError.
+    `response_schema`/`schema_name` berilmasa, speaking-partner sxemasi
+    ishlatiladi (mavjud chaqiruvchilar o'zgarishsiz ishlaydi).
+
+    Qaytadi: sxemaga mos dict. Xato bo'lsa AzureOpenAIError.
     """
     if not is_configured():
         raise AzureOpenAIError("AZURE_OPENAI_ENDPOINT yoki AZURE_OPENAI_KEY o'rnatilmagan")
@@ -122,9 +150,9 @@ def generate_chat(system_instruction: str, contents: list, preferred_model=None)
         "response_format": {
             "type": "json_schema",
             "json_schema": {
-                "name": "speaking_reply",
+                "name": schema_name,
                 "strict": True,
-                "schema": _RESPONSE_SCHEMA,
+                "schema": _strictify(response_schema) if response_schema else _RESPONSE_SCHEMA,
             },
         },
     }

@@ -19,7 +19,7 @@ from sqlalchemy.orm import Session
 import srs
 from auth import get_current_user
 from database import get_db
-from models import Book, Unit, UnitCompletion, User, UserWord, Word
+from models import Book, Unit, UnitCompletion, User, UserWord, Word, WordLearnedEvent
 from gapfill import build_gap
 from quiz_routes import pick_distractors
 from schemes import ReviewSubmitModel
@@ -551,6 +551,19 @@ def submit_reviews(
 
         if state["stage"] > before_stage:
             stage_ups.append(word_id)
+
+        # Leaderboard: so'z BIRINCHI marta "yodlangan" (stage=4, ILOVANING
+        # BOSH METRIKASI — active_words bilan bir xil chegara) darajasiga
+        # yetganda, bir martalik hodisa yoziladi. `stage` keyin pasayishi
+        # mumkin, lekin bu yutuq o'chmasligi kerak — shuning uchun UNIQUE
+        # (user_id, word_id) va oldindan mavjudligini tekshiramiz.
+        if state["stage"] >= srs.MAX_STAGE_PHASE1 and before_stage < srs.MAX_STAGE_PHASE1:
+            already = db.query(WordLearnedEvent.id).filter(
+                WordLearnedEvent.user_id == user.id,
+                WordLearnedEvent.word_id == word_id,
+            ).first()
+            if already is None:
+                db.add(WordLearnedEvent(user_id=user.id, word_id=word_id))
 
         result = {
             "word_id": word_id,

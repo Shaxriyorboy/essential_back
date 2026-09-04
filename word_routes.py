@@ -42,6 +42,7 @@ def _word_dict(word, fav_ids, comment_map):
         'word_classes': word.word_classes,
         'isFavorite': word.id in fav_ids,
         'unit_id': word.unit_id,
+        'mnemonic': word.mnemonic,
     }
 
 

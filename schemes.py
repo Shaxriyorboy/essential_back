@@ -193,6 +193,25 @@ class ReviewAnswerItem(BaseModel):
     known: Optional[bool] = None
 
 
+class PlacementAnswerItem(BaseModel):
+    word_id: int
+    answer: str   # foydalanuvchi tanlagan variant (word_en)
+
+
+class PlacementSubmitModel(BaseModel):
+    answers: List[PlacementAnswerItem]
+
+    class Config:
+        json_schema_extra = {
+            "example": {
+                "answers": [
+                    {"word_id": 1, "answer": "apple"},
+                    {"word_id": 2, "answer": "book"},
+                ],
+            }
+        }
+
+
 class ReviewSubmitModel(BaseModel):
     """Sessiya natijalari — BATCH yuboriladi (har savolda so'rov qilinmaydi)."""
     local_date: str                    # client mahalliy sanasi "YYYY-MM-DD"

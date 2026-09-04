@@ -76,14 +76,22 @@ class GeminiError(Exception):
     """Gemini bilan ishlashda yuzaga kelgan xato (kalit yo'q, tarmoq, yaroqsiz javob)."""
 
 
-def generate_chat(system_instruction: str, contents: list, preferred_model=None) -> dict:
+def generate_chat(
+    system_instruction: str,
+    contents: list,
+    preferred_model=None,
+    response_schema: dict = None,
+) -> dict:
     """Gemini'ga structured-output bilan so'rov yuboradi va tayyor dict qaytaradi.
 
     system_instruction — rol + dynamic context (USER + TARGET WORDS).
     contents — [{"role": "user"|"model", "parts": [{"text": ...}]}] suhbat tarixi.
+    response_schema — berilmasa, speaking-partner javob sxemasi (_RESPONSE_SCHEMA)
+        ishlatiladi (mavjud chaqiruvchilar o'zgarishsiz ishlashda davom etadi).
+        Boshqa xil structured-output kerak bo'lgan chaqiruvchilar (masalan
+        mnemonika generatsiyasi) o'z sxemasini uzatadi.
 
-    Qaytadi: {reply, corrections, target_words_used_by_user, target_words_introduced}.
-    Xato bo'lsa GeminiError ko'taradi.
+    Qaytadi: response_schema'ga mos dict. Xato bo'lsa GeminiError ko'taradi.
     """
     if not GEMINI_API_KEY:
         raise GeminiError("GEMINI_API_KEY o'rnatilmagan")
@@ -91,7 +99,7 @@ def generate_chat(system_instruction: str, contents: list, preferred_model=None)
     base_gen_config = {
         "temperature": 0.8,
         "responseMimeType": "application/json",
-        "responseSchema": _RESPONSE_SCHEMA,
+        "responseSchema": response_schema or _RESPONSE_SCHEMA,
     }
 
     def _body_for(model):

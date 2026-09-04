@@ -12,6 +12,9 @@ from review_routes import review_router
 from streak_routes import streak_router
 from device_routes import device_router
 from speaking_routes import speaking_router
+from mnemonic_routes import mnemonic_router
+from leaderboard_routes import leaderboard_router
+from placement_routes import placement_router
 from telegram_routes import telegram_router, ensure_webhook
 from database import Base, engine
 from sqlalchemy import text
@@ -47,6 +50,18 @@ def _ensure_schema():
             conn.execute(text(
                 "CREATE INDEX IF NOT EXISTS ix_user_words_due "
                 "ON user_words (user_id, due_date)"))
+            # AI mnemonika (xotira ilgagi) — admin panel batch generatsiya qiladi
+            conn.execute(text(
+                "ALTER TABLE word ADD COLUMN IF NOT EXISTS mnemonic TEXT"))
+            # Placement test — oxirgi natija keshi (ixtiyoriy, profile uchun)
+            conn.execute(text(
+                "ALTER TABLE users ADD COLUMN IF NOT EXISTS last_placement_book_id INTEGER"))
+            conn.execute(text(
+                "ALTER TABLE users ADD COLUMN IF NOT EXISTS last_placement_at TIMESTAMP"))
+            # Leaderboard: haftalik/umumiy "yodlangan so'zlar" so'rovi tez bo'lishi uchun
+            conn.execute(text(
+                "CREATE INDEX IF NOT EXISTS ix_word_learned_user_date "
+                "ON word_learned_events (user_id, learned_at)"))
         elif dialect == "sqlite":
             ucols = [r[1] for r in conn.execute(text("PRAGMA table_info(users)"))]
             if "apple_sub" not in ucols:
@@ -64,6 +79,17 @@ def _ensure_schema():
             conn.execute(text(
                 "CREATE INDEX IF NOT EXISTS ix_user_words_due "
                 "ON user_words (user_id, due_date)"))
+            wcols = [r[1] for r in conn.execute(text("PRAGMA table_info(word)"))]
+            if "mnemonic" not in wcols:
+                conn.execute(text("ALTER TABLE word ADD COLUMN mnemonic TEXT"))
+            if "last_placement_book_id" not in ucols:
+                conn.execute(text("ALTER TABLE users ADD COLUMN last_placement_book_id INTEGER"))
+            if "last_placement_at" not in ucols:
+                conn.execute(text("ALTER TABLE users ADD COLUMN last_placement_at TIMESTAMP"))
+            # Leaderboard: haftalik/umumiy "yodlangan so'zlar" so'rovi tez bo'lishi uchun
+            conn.execute(text(
+                "CREATE INDEX IF NOT EXISTS ix_word_learned_user_date "
+                "ON word_learned_events (user_id, learned_at)"))
 
 app.add_middleware(
     CORSMiddleware,
@@ -88,6 +114,9 @@ app.include_router(review_router)
 app.include_router(streak_router)
 app.include_router(device_router)
 app.include_router(speaking_router)
+app.include_router(mnemonic_router)
+app.include_router(leaderboard_router)
+app.include_router(placement_router)
 app.include_router(account_router)
 app.include_router(telegram_router)
 

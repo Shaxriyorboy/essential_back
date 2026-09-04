@@ -25,19 +25,27 @@ def active_provider() -> str:
     return "azure" if azure_openai.is_configured() else "gemini"
 
 
-def generate_chat(system_instruction: str, contents: list, preferred_model=None) -> dict:
+def generate_chat(
+    system_instruction: str,
+    contents: list,
+    preferred_model=None,
+    response_schema: dict = None,
+    schema_name: str = "speaking_reply",
+) -> dict:
     provider = active_provider()
     if provider == "azure":
         import azure_openai
         try:
             return azure_openai.generate_chat(
-                system_instruction, contents, preferred_model)
+                system_instruction, contents, preferred_model,
+                response_schema=response_schema, schema_name=schema_name)
         except azure_openai.AzureOpenAIError as e:
             raise LLMError(str(e))
     else:
         import gemini
         try:
             return gemini.generate_chat(
-                system_instruction, contents, preferred_model)
+                system_instruction, contents, preferred_model,
+                response_schema=response_schema)
         except gemini.GeminiError as e:
             raise LLMError(str(e))

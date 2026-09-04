@@ -41,6 +41,11 @@ class User(Base):
     tier = Column(String, default="free")
     tier_expires_at = Column(DateTime, nullable=True)
 
+    # Placement test — oxirgi natija (profile'da ko'rsatish uchun, ixtiyoriy).
+    # Test o'zi STATELESS (holat saqlanmaydi) — bu faqat OXIRGI natija keshi.
+    last_placement_book_id = Column(Integer, ForeignKey('book.id'), nullable=True)
+    last_placement_at = Column(DateTime, nullable=True)
+
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
 
 
@@ -290,3 +295,29 @@ class Word(Base):
     isFavorite = Column(Boolean,default=False)
     unit_id = Column(Integer, ForeignKey('unit.id'))
     unit = relationship("Unit", back_populates='word')
+
+    # AI mnemonika (xotira ilgagi) — admin panel orqali batch generatsiya
+    # qilinadi va bazaga saqlanadi (barcha userlarga bir xil, keshlangan).
+    # `main.py:_ensure_schema()` mavjud bazaga ustun sifatida qo'shadi.
+    mnemonic = Column(Text, nullable=True)
+
+
+class WordLearnedEvent(Base):
+    """Foydalanuvchi biror so'zni birinchi marta "yodladi" (stage=4, erkin
+    nutq/faol) darajasiga yetgan hodisa — leaderboard uchun.
+
+    Joriy `UserWord.stage` o'rniga alohida event sifatida saqlanishining
+    sababi: stage keyinchalik pasayishi mumkin, lekin "yodlagan so'zlar soni"
+    yutuq sifatida barqaror qolishi kerak. Shu bilan birga haftalik/umumiy
+    reyting bir xil manbadan hisoblanadi (`learned_at` bo'yicha filtrlanadi).
+    Bu YANGI jadval — `create_all` uni avtomatik yaratadi.
+    """
+    __tablename__ = 'word_learned_events'
+    id = Column(Integer, primary_key=True)
+    user_id = Column(Integer, ForeignKey('users.id'), index=True)
+    word_id = Column(Integer, ForeignKey('word.id'), index=True)
+    learned_at = Column(DateTime, default=lambda: datetime.now(timezone.utc), index=True)
+
+    __table_args__ = (
+        UniqueConstraint('user_id', 'word_id', name='uq_user_word_learned'),
+    )
