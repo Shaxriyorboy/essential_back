@@ -18,6 +18,7 @@ from xp_routes import xp_router
 from placement_routes import placement_router
 from telegram_routes import telegram_router, ensure_webhook
 from database import Base, engine
+from mnemonic_seed import seed_mnemonics
 from sqlalchemy import text
 
 app = FastAPI()
@@ -107,6 +108,7 @@ app.add_middleware(
 
 Base.metadata.create_all(bind=engine)
 _ensure_schema()
+seed_mnemonics(engine)
 
 app.include_router(auth_router)
 app.include_router(book_router)
