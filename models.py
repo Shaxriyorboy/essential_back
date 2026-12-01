@@ -35,6 +35,10 @@ class User(Base):
     # `_ensure_schema` (main.py) qo'shadi.
     streak_freezes = Column(Integer, default=0)
 
+    # XP (tajriba ballari) — jami. Har bir hodisa `XpEvent` da ham saqlanadi
+    # (haftalik liga shundan hisoblanadi); bu ustun tez o'qish uchun kesh.
+    xp = Column(Integer, default=0)
+
     # AI Speaking tarifi. "free" | "pro" | "premium". Kunlik vaqt limiti shunга
     # qarab beriladi (TIER_DAILY_SECONDS). tier_expires_at — oylik obuna tugash
     # sanasi (None = bepul/cheksiz). Tugagach avtomatik "free"ga qaytadi.
@@ -321,3 +325,20 @@ class WordLearnedEvent(Base):
     __table_args__ = (
         UniqueConstraint('user_id', 'word_id', name='uq_user_word_learned'),
     )
+
+class XpEvent(Base):
+    """XP berilgan har bir hodisa (to'g'ri javob, kun yopildi, jumboq, sandiq).
+
+    `ref` — bir martalik mukofotlar uchun (masalan "puzzle-12", "chest-2026-11-25"):
+    bir foydalanuvchiga bir xil `ref` bilan ikkinchi marta XP berilmaydi.
+    Haftalik liga `created_at` bo'yicha yig'indidan hisoblanadi.
+    Bu YANGI jadval — `create_all` uni avtomatik yaratadi.
+    """
+    __tablename__ = 'xp_events'
+    __table_args__ = (UniqueConstraint('user_id', 'ref', name='uq_xp_user_ref'),)
+    id = Column(Integer, primary_key=True)
+    user_id = Column(Integer, ForeignKey('users.id'), index=True)
+    amount = Column(Integer, nullable=False)
+    source = Column(String, nullable=False)
+    ref = Column(String, nullable=True)
+    created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc), index=True)

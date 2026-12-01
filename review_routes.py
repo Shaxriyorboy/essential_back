@@ -17,6 +17,7 @@ from sqlalchemy import and_, func, or_, tuple_
 from sqlalchemy.orm import Session
 
 import srs
+import xp
 from auth import get_current_user
 from database import get_db
 from models import Book, Unit, UnitCompletion, User, UserWord, Word, WordLearnedEvent
@@ -627,6 +628,12 @@ def submit_reviews(
     if goal_met:
         streak = close_day(db, user, body.local_date, "review", score)
 
+    # XP: har bir to'g'ri javob + kun birinchi marta yopilganda bonus
+    xp_gained = xp.award(db, user, correct_count * xp.XP_PER_CORRECT, 'review')
+    if streak.get("increased"):
+        xp_gained += xp.award(db, user, xp.XP_DAY_CLOSED, 'day_closed',
+                              ref=f'day-{body.local_date}')
+
     # MUHIM: commit HAR DOIM shu yerda bajariladi.
     #
     # Avval commit `close_day` ga tashlab qo'yilgan edi, u esa kun ALLAQACHON
@@ -643,6 +650,8 @@ def submit_reviews(
         "stage_ups": stage_ups,
         "goal_met": goal_met,
         "streak": streak,
+        "xp_gained": xp_gained,
+        "xp": xp.summary(db, user),
     })
 
 
@@ -754,4 +763,5 @@ def get_stats(
         "current_streak": user.current_streak or 0,
         "longest_streak": user.longest_streak or 0,
         "streak_freezes": user.streak_freezes or 0,
+        "xp": xp.summary(db, user),
     })

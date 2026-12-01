@@ -22,6 +22,7 @@ from models import (
     UserWord,
     WordComment,
     WordLearnedEvent,
+    XpEvent,
 )
 
 from schemes import GoogleAuthModel, AppleAuthModel, RefreshModel
@@ -52,6 +53,7 @@ USER_OWNED_MODELS = (
     SpeakingHistory,
     UserWord,
     WordLearnedEvent,
+    XpEvent,
 )
 
 auth_router = APIRouter(prefix='/auth')

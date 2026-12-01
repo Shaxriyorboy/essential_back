@@ -14,6 +14,7 @@ from device_routes import device_router
 from speaking_routes import speaking_router
 from mnemonic_routes import mnemonic_router
 from leaderboard_routes import leaderboard_router
+from xp_routes import xp_router
 from placement_routes import placement_router
 from telegram_routes import telegram_router, ensure_webhook
 from database import Base, engine
@@ -58,6 +59,9 @@ def _ensure_schema():
                 "ALTER TABLE users ADD COLUMN IF NOT EXISTS last_placement_book_id INTEGER"))
             conn.execute(text(
                 "ALTER TABLE users ADD COLUMN IF NOT EXISTS last_placement_at TIMESTAMP"))
+            # XP (tajriba ballari) keshi
+            conn.execute(text(
+                "ALTER TABLE users ADD COLUMN IF NOT EXISTS xp INTEGER DEFAULT 0"))
             # Leaderboard: haftalik/umumiy "yodlangan so'zlar" so'rovi tez bo'lishi uchun
             conn.execute(text(
                 "CREATE INDEX IF NOT EXISTS ix_word_learned_user_date "
@@ -86,6 +90,8 @@ def _ensure_schema():
                 conn.execute(text("ALTER TABLE users ADD COLUMN last_placement_book_id INTEGER"))
             if "last_placement_at" not in ucols:
                 conn.execute(text("ALTER TABLE users ADD COLUMN last_placement_at TIMESTAMP"))
+            if "xp" not in ucols:
+                conn.execute(text("ALTER TABLE users ADD COLUMN xp INTEGER DEFAULT 0"))
             # Leaderboard: haftalik/umumiy "yodlangan so'zlar" so'rovi tez bo'lishi uchun
             conn.execute(text(
                 "CREATE INDEX IF NOT EXISTS ix_word_learned_user_date "
@@ -116,6 +122,7 @@ app.include_router(device_router)
 app.include_router(speaking_router)
 app.include_router(mnemonic_router)
 app.include_router(leaderboard_router)
+app.include_router(xp_router)
 app.include_router(placement_router)
 app.include_router(account_router)
 app.include_router(telegram_router)

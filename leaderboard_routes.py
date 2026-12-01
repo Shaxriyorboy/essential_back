@@ -16,7 +16,8 @@ from sqlalchemy.orm import Session
 
 from auth import get_current_user
 from database import get_db
-from models import User, WordLearnedEvent
+import xp
+from models import User, WordLearnedEvent, XpEvent
 
 leaderboard_router = APIRouter(prefix='/leaderboard')
 
@@ -123,6 +124,62 @@ def words_leaderboard(
             .scalar()
         ) or 0
         me = {'rank': higher + 1, 'value': my_value}
+
+    return jsonable_encoder({
+        'success': True, 'code': 200, 'message': 'Hammasi yaxshi',
+        'data': {'entries': entries, 'me': me},
+    })
+
+
+@leaderboard_router.get('/xp')
+def xp_leaderboard(
+    period: str = Query('weekly', pattern='^(weekly|alltime)$'),
+    limit: int = Query(DEFAULT_LIMIT, ge=1, le=100),
+    db: Session = Depends(get_db),
+    user: User = Depends(get_current_user),
+):
+    """XP bo'yicha reyting. `weekly` — haftalik liga (Dushanbadan beri),
+    `alltime` — jami XP (`User.xp`)."""
+    if period == 'alltime':
+        top = (
+            db.query(User)
+            .filter(User.xp > 0)
+            .order_by(User.xp.desc(), User.id.asc())
+            .limit(limit)
+            .all()
+        )
+        entries = [_entry(u, u.xp or 0, i + 1) for i, u in enumerate(top)]
+        my_value = user.xp or 0
+        me = None
+        if my_value > 0:
+            higher = db.query(func.count(User.id)).filter(User.xp > my_value).scalar() or 0
+            me = {'rank': higher + 1, 'value': my_value}
+    else:
+        total = func.sum(XpEvent.amount)
+        base = (
+            db.query(XpEvent.user_id.label('user_id'), total.label('cnt'))
+            .filter(XpEvent.created_at >= xp.week_start_utc())
+            .group_by(XpEvent.user_id)
+        )
+        top_rows = base.order_by(total.desc()).limit(limit).all()
+        users_by_id = {
+            u.id: u for u in
+            db.query(User).filter(User.id.in_([r.user_id for r in top_rows])).all()
+        } if top_rows else {}
+        entries = [
+            _entry(users_by_id[r.user_id], int(r.cnt or 0), i + 1)
+            for i, r in enumerate(top_rows)
+            if r.user_id in users_by_id
+        ]
+        my_value = xp.weekly_xp(db, user.id)
+        me = None
+        if my_value > 0:
+            subq = base.subquery()
+            higher = (
+                db.query(func.count()).select_from(subq)
+                .filter(subq.c.cnt > my_value).scalar()
+            ) or 0
+            me = {'rank': higher + 1, 'value': int(my_value)}
 
     return jsonable_encoder({
         'success': True, 'code': 200, 'message': 'Hammasi yaxshi',
