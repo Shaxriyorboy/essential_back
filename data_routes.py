@@ -6,9 +6,13 @@ from sqlalchemy.orm import Session
 from pydantic import BaseModel
 from models import Book, Unit, Word
 from database import get_db
+from speaking_routes import require_admin_secret
 
+# Butun router faqat admin panel uchun: import bazani butunlay almashtira oladi
+# (TRUNCATE ... CASCADE — foydalanuvchilar progressini ham o'chiradi).
 data_router = APIRouter(
-    prefix='/data'
+    prefix='/data',
+    dependencies=[Depends(require_admin_secret)],
 )
 
 

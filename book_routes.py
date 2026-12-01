@@ -4,6 +4,7 @@ from sqlalchemy.orm import Session
 from schemes import BookModel
 from models import Book, Unit, Word
 from database import get_db
+from speaking_routes import require_admin_secret
 
 book_router = APIRouter(
     prefix='/book'
@@ -15,7 +16,8 @@ async def book_route():
     return {'message': 'bu sahifa kitoblar uchun asosiy'}
 
 
-@book_router.post('/add-book', status_code=201)
+@book_router.post('/add-book', status_code=201,
+                  dependencies=[Depends(require_admin_secret)])
 async def add_book(book: BookModel, db: Session = Depends(get_db)):
     new_book = Book(
         name=book.name
@@ -35,7 +37,8 @@ async def add_book(book: BookModel, db: Session = Depends(get_db)):
     return jsonable_encoder(custom_data)
 
 
-@book_router.put('/edit-book/{id}', status_code=201)
+@book_router.put('/edit-book/{id}', status_code=201,
+                 dependencies=[Depends(require_admin_secret)])
 async def edit_book(book: BookModel, id: int, db: Session = Depends(get_db)):
     book_old = db.query(Book).filter(Book.id == id).first()
 
@@ -58,7 +61,8 @@ async def edit_book(book: BookModel, id: int, db: Session = Depends(get_db)):
     return jsonable_encoder(custom_data)
 
 
-@book_router.delete('/delete-book', status_code=202)
+@book_router.delete('/delete-book', status_code=202,
+                    dependencies=[Depends(require_admin_secret)])
 async def deleteBook(id: int, db: Session = Depends(get_db)):
     book = db.query(Book).filter(id == Book.id).first()
 

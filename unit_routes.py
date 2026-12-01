@@ -4,6 +4,7 @@ from sqlalchemy.orm import Session
 from schemes import UnitModel
 from models import Book, Unit, Word
 from database import get_db
+from speaking_routes import require_admin_secret
 
 unit_router = APIRouter(
     prefix='/unit'
@@ -15,7 +16,8 @@ async def get_unit():
     return {"message": "Bu sahifa unitlar uchun"}
 
 
-@unit_router.post('/add-unit', status_code=201)
+@unit_router.post('/add-unit', status_code=201,
+                  dependencies=[Depends(require_admin_secret)])
 async def add_unit(unit: UnitModel, db: Session = Depends(get_db)):
     book = db.query(Book).filter(Book.id == unit.book_id).first()
     if book is None:
@@ -76,7 +78,8 @@ async def get_single_unit(book_id: int, db: Session = Depends(get_db)):
     return jsonable_encoder(custom_data)
 
 
-@unit_router.put('/edit-unit/{id}', status_code=200)
+@unit_router.put('/edit-unit/{id}', status_code=200,
+                 dependencies=[Depends(require_admin_secret)])
 async def edit_unit(id: int, unit: UnitModel, db: Session = Depends(get_db)):
     unit_old = db.query(Unit).filter(Unit.id == id).first()
     if unit_old is None:
@@ -106,7 +109,8 @@ async def edit_unit(id: int, unit: UnitModel, db: Session = Depends(get_db)):
     })
 
 
-@unit_router.delete('/delete-unit/{id}', status_code=200)
+@unit_router.delete('/delete-unit/{id}', status_code=200,
+                    dependencies=[Depends(require_admin_secret)])
 async def delete_unit(id: int, db: Session = Depends(get_db)):
     unit = db.query(Unit).filter(Unit.id == id).first()
     if unit is None:

@@ -4,6 +4,7 @@ from sqlalchemy.orm import Session
 from schemes import WordModel
 from models import Word, Unit, UserFavorite, WordComment, User
 from database import get_db
+from speaking_routes import require_admin_secret
 from auth import get_current_user, get_current_user_optional
 
 word_router = APIRouter(
@@ -46,7 +47,8 @@ def _word_dict(word, fav_ids, comment_map):
     }
 
 
-@word_router.post('/add-word')
+@word_router.post('/add-word',
+                  dependencies=[Depends(require_admin_secret)])
 async def add_new_word(word: WordModel, db: Session = Depends(get_db)):
     unit = db.query(Unit).filter(Unit.id == word.unit_id).first()
     if unit is None:
@@ -93,7 +95,8 @@ async def add_new_word(word: WordModel, db: Session = Depends(get_db)):
     return jsonable_encoder(custom_data)
 
 
-@word_router.delete('/delete-word')
+@word_router.delete('/delete-word',
+                    dependencies=[Depends(require_admin_secret)])
 async def delete_word(id: int, db: Session = Depends(get_db)):
     word = db.query(Word).filter(Word.id == id).first()
 
@@ -238,7 +241,8 @@ async def add_comment_words(
     })
 
 
-@word_router.put('/edit-word/{id}', status_code=200)
+@word_router.put('/edit-word/{id}', status_code=200,
+                 dependencies=[Depends(require_admin_secret)])
 async def edit_word(id: int, word: WordModel, db: Session = Depends(get_db)):
     word_old = db.query(Word).filter(Word.id == id).first()
     if word_old is None:
