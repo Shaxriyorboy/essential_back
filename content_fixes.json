@@ -1,0 +1,5084 @@
+[
+ {
+  "id": 4,
+  "word_en": "arrive",
+  "field": "definition",
+  "old": "I iffm&",
+  "new": "To arrive is to get to or reach some place."
+ },
+ {
+  "id": 4,
+  "word_en": "arrive",
+  "field": "example",
+  "old": "To arrive is to get to or reach some place.",
+  "new": "We arrived at the airport early."
+ },
+ {
+  "id": 80,
+  "word_en": "village",
+  "field": "definition",
+  "old": "n.",
+  "new": "A village is a very small town."
+ },
+ {
+  "id": 80,
+  "word_en": "village",
+  "field": "example",
+  "old": "A village is a very small town.",
+  "new": "Everyone in the village knows each other."
+ },
+ {
+  "id": 127,
+  "word_en": "contribute",
+  "field": "definition",
+  "old": "To contribute to something means to do something to make it successfi",
+  "new": "To contribute to something means to do something to make it successful."
+ },
+ {
+  "id": 162,
+  "word_en": "beach",
+  "field": "definition",
+  "old": "n.",
+  "new": "The beach is a sandy or rocky place by the ocean."
+ },
+ {
+  "id": 162,
+  "word_en": "beach",
+  "field": "example",
+  "old": "The beach is a sandy or rocky place by the ocean.",
+  "new": "We played in the sand at the beach."
+ },
+ {
+  "id": 283,
+  "word_en": "characteristic",
+  "field": "definition",
+  "old": "A characteristic is something that shows what a person or a thing is like]",
+  "new": "A characteristic is something that shows what a person or a thing is like"
+ },
+ {
+  "id": 456,
+  "word_en": "safety",
+  "field": "definition",
+  "old": "n.",
+  "new": "Safety is the condition of being safe and free from danger."
+ },
+ {
+  "id": 456,
+  "word_en": "safety",
+  "field": "example",
+  "old": "Safety means to be the condition of being safe and free from danger.",
+  "new": "Wear a helmet for your safety."
+ },
+ {
+  "id": 463,
+  "word_en": "complex",
+  "field": "definition",
+  "old": "If something is complex, it has many small parts. It is hard to understan",
+  "new": "If something is complex, it has many small parts. It is hard to understand."
+ },
+ {
+  "id": 467,
+  "word_en": "fit",
+  "field": "definition",
+  "old": "If something fits, it is small enough orthe right size to go there.",
+  "new": "If something fits, it is small enough or the right size to go there."
+ },
+ {
+  "id": 501,
+  "word_en": "advice",
+  "field": "example",
+  "old": "I don’t know how to study for my exams. Can you give me some advicel",
+  "new": "I don't know how to study for my exams. Can you give me some advice?"
+ },
+ {
+  "id": 504,
+  "word_en": "attract",
+  "field": "definition",
+  "old": "To attract means to make a person or thing come closer or be intereste",
+  "new": "To attract means to make a person or thing come closer or be interested."
+ },
+ {
+  "id": 510,
+  "word_en": "maintain",
+  "field": "example",
+  "old": "ayni holda saqlamoq",
+  "new": "The driver maintained the same speed all the way home."
+ },
+ {
+  "id": 533,
+  "word_en": "journey",
+  "field": "definition",
+  "old": "n.",
+  "new": "A journey is a long trip."
+ },
+ {
+  "id": 533,
+  "word_en": "journey",
+  "field": "example",
+  "old": "A journey is a long trip.",
+  "new": "The journey across the desert took three days."
+ },
+ {
+  "id": 605,
+  "word_en": "eager",
+  "field": "definition",
+  "old": "The word eager is used in common English.",
+  "new": "If you are eager, you really want to do something."
+ },
+ {
+  "id": 605,
+  "word_en": "eager",
+  "field": "example",
+  "old": "I learned the word eager today.",
+  "new": "The children were eager to open their presents."
+ },
+ {
+  "id": 605,
+  "word_en": "eager",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 606,
+  "word_en": "household",
+  "field": "definition",
+  "old": "The word household is used in common English.",
+  "new": "A household is all the people who live together in a home."
+ },
+ {
+  "id": 606,
+  "word_en": "household",
+  "field": "example",
+  "old": "I learned the word household today.",
+  "new": "Everyone in our household helps with the cooking."
+ },
+ {
+  "id": 607,
+  "word_en": "intent",
+  "field": "definition",
+  "old": "The word intent is used in common English.",
+  "new": "An intent is what you plan or mean to do."
+ },
+ {
+  "id": 607,
+  "word_en": "intent",
+  "field": "example",
+  "old": "I learned the word intent today.",
+  "new": "His intent was to help, not to cause trouble."
+ },
+ {
+  "id": 608,
+  "word_en": "landscape",
+  "field": "definition",
+  "old": "The word landscape is used in common English.",
+  "new": "A landscape is everything you can see when you look across an area of land."
+ },
+ {
+  "id": 608,
+  "word_en": "landscape",
+  "field": "example",
+  "old": "I learned the word landscape today.",
+  "new": "The landscape was full of green hills and trees."
+ },
+ {
+  "id": 609,
+  "word_en": "lift",
+  "field": "definition",
+  "old": "The word lift is used in common English.",
+  "new": "To lift something is to move it to a higher place."
+ },
+ {
+  "id": 609,
+  "word_en": "lift",
+  "field": "example",
+  "old": "I learned the word lift today.",
+  "new": "He lifted the heavy box onto the table."
+ },
+ {
+  "id": 609,
+  "word_en": "lift",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 610,
+  "word_en": "load",
+  "field": "definition",
+  "old": "The word load is used in common English.",
+  "new": "To load something is to put a lot of things on or into it."
+ },
+ {
+  "id": 610,
+  "word_en": "load",
+  "field": "example",
+  "old": "I learned the word load today.",
+  "new": "They loaded the truck with boxes."
+ },
+ {
+  "id": 610,
+  "word_en": "load",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 616,
+  "word_en": "rapidly",
+  "field": "example",
+  "old": "■ The train moved rapidly on the tracks.",
+  "new": "The train moved rapidly on the tracks."
+ },
+ {
+  "id": 619,
+  "word_en": "shine",
+  "field": "example",
+  "old": "■ The candles are shining in the dark room.",
+  "new": "The candles are shining in the dark room."
+ },
+ {
+  "id": 620,
+  "word_en": "spill",
+  "field": "definition",
+  "old": "The word spill is used in common English.",
+  "new": "To spill something is to let a liquid fall out of its container by accident."
+ },
+ {
+  "id": 620,
+  "word_en": "spill",
+  "field": "example",
+  "old": "I learned the word spill today.",
+  "new": "I spilled milk on the table."
+ },
+ {
+  "id": 620,
+  "word_en": "spill",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 627,
+  "word_en": "jewelry",
+  "field": "example",
+  "old": "■ The woman looked beautiful with her nice dress and jewelry.",
+  "new": "The woman looked beautiful with her nice dress and jewelry."
+ },
+ {
+  "id": 629,
+  "word_en": "meteor",
+  "field": "example",
+  "old": "■ We saw a meteor in the sky last night.",
+  "new": "We saw a meteor in the sky last night."
+ },
+ {
+  "id": 635,
+  "word_en": "steam",
+  "field": "example",
+  "old": "l/lle could see the steam rise from the boiling water.",
+  "new": "We could see the steam rise from the boiling water."
+ },
+ {
+  "id": 642,
+  "word_en": "battle",
+  "field": "example",
+  "old": "■ The battle lasted for many days.",
+  "new": "The battle lasted for many days."
+ },
+ {
+  "id": 643,
+  "word_en": "bow",
+  "field": "example",
+  "old": "■ He went hunting with a bow and arrow.",
+  "new": "He went hunting with a bow and arrow."
+ },
+ {
+  "id": 646,
+  "word_en": "disadvantage",
+  "field": "example",
+  "old": "■ Mike had a disadvantage in the race since he hurt his knee.",
+  "new": "Mike had a disadvantage in the race since he hurt his knee."
+ },
+ {
+  "id": 650,
+  "word_en": "intend",
+  "field": "definition",
+  "old": "The word intend is used in common English.",
+  "new": "To intend to do something is to plan to do it."
+ },
+ {
+  "id": 650,
+  "word_en": "intend",
+  "field": "example",
+  "old": "I learned the word intend today.",
+  "new": "I intend to visit my grandmother this weekend."
+ },
+ {
+  "id": 650,
+  "word_en": "intend",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 658,
+  "word_en": "twist",
+  "field": "example",
+  "old": "■She twisted the spaghetti around her fork.",
+  "new": "She twisted the spaghetti around her fork."
+ },
+ {
+  "id": 659,
+  "word_en": "unless",
+  "field": "example",
+  "old": "■ Unless you clean your room, you cannot play with your friends.",
+  "new": "Unless you clean your room, you cannot play with your friends."
+ },
+ {
+  "id": 660,
+  "word_en": "weapon",
+  "field": "example",
+  "old": "■ Swords have been used as weapons for thousands of years.",
+  "new": "Swords have been used as weapons for thousands of years."
+ },
+ {
+  "id": 666,
+  "word_en": "estimate",
+  "field": "example",
+  "old": "■ The boy estimated that he was one meter tall.",
+  "new": "The boy estimated that he was one meter tall."
+ },
+ {
+  "id": 669,
+  "word_en": "marathon",
+  "field": "example",
+  "old": "> I ran a marathon, and now my legs are tired.",
+  "new": "I ran a marathon, and now my legs are tired."
+ },
+ {
+  "id": 678,
+  "word_en": "terror",
+  "field": "example",
+  "old": ">I felt a sense of terror when the tiger chased me.",
+  "new": "I felt a sense of terror when the tiger chased me."
+ },
+ {
+  "id": 679,
+  "word_en": "threat",
+  "field": "example",
+  "old": "■ Due to the dark clouds, there was a threat of a bad storm.",
+  "new": "Due to the dark clouds, there was a threat of a bad storm."
+ },
+ {
+  "id": 684,
+  "word_en": "border",
+  "field": "example",
+  "old": "> The postcard had a pretty green border of pine needles.",
+  "new": "The postcard had a pretty green border of pine needles."
+ },
+ {
+  "id": 685,
+  "word_en": "congratulate",
+  "field": "example",
+  "old": "■ Bill and Angela congratulated each other on a job well done.",
+  "new": "Bill and Angela congratulated each other on a job well done."
+ },
+ {
+  "id": 696,
+  "word_en": "sink",
+  "field": "example",
+  "old": "■ The boat had a hole in it, and it sank into the ocean.",
+  "new": "The boat had a hole in it, and it sank into the ocean."
+ },
+ {
+  "id": 697,
+  "word_en": "superior",
+  "field": "example",
+  "old": "■ I think cooking outdoors is superior to cooking indoors.",
+  "new": "I think cooking outdoors is superior to cooking indoors."
+ },
+ {
+  "id": 698,
+  "word_en": "surround",
+  "field": "example",
+  "old": "1/1le surrounded the suspect on all four sides.",
+  "new": "We surrounded the suspect on all four sides."
+ },
+ {
+  "id": 699,
+  "word_en": "thick",
+  "field": "example",
+  "old": "■ The fog was so thick that I couldn’t see through it.",
+  "new": "The fog was so thick that I couldn’t see through it."
+ },
+ {
+  "id": 705,
+  "word_en": "chase",
+  "field": "example",
+  "old": "■ I was chased by an angry native.",
+  "new": "I was chased by an angry native."
+ },
+ {
+  "id": 710,
+  "word_en": "fee",
+  "field": "definition",
+  "old": "The word fee is used in common English.",
+  "new": "A fee is money that you pay to do or use something."
+ },
+ {
+  "id": 710,
+  "word_en": "fee",
+  "field": "example",
+  "old": "I learned the word fee today.",
+  "new": "The museum has an entrance fee of five dollars."
+ },
+ {
+  "id": 714,
+  "word_en": "mood",
+  "field": "example",
+  "old": "■ I am in a good mood because I did well on my math test.",
+  "new": "I am in a good mood because I did well on my math test."
+ },
+ {
+  "id": 715,
+  "word_en": "palace",
+  "field": "example",
+  "old": "■ The king and queen live in a beautiful palace.",
+  "new": "The king and queen live in a beautiful palace."
+ },
+ {
+  "id": 721,
+  "word_en": "basis",
+  "field": "example",
+  "old": "■ My grandfather gets his hearing checked on a yearly basis.",
+  "new": "My grandfather gets his hearing checked on a yearly basis."
+ },
+ {
+  "id": 727,
+  "word_en": "depart",
+  "field": "example",
+  "old": "■ The plane departed for Italy at 3:00 this afternoon.",
+  "new": "The plane departed for Italy at 3:00 this afternoon."
+ },
+ {
+  "id": 729,
+  "word_en": "factual",
+  "field": "example",
+  "old": "■ John learns about history from factual books.",
+  "new": "John learns about history from factual books."
+ },
+ {
+  "id": 731,
+  "word_en": "mission",
+  "field": "example",
+  "old": "■ The woman’s mission was to help sick people.",
+  "new": "The woman’s mission was to help sick people."
+ },
+ {
+  "id": 733,
+  "word_en": "occupation",
+  "field": "example",
+  "old": "■ My father’s occupation is a dentist r",
+  "new": "My father’s occupation is a dentist r"
+ },
+ {
+  "id": 734,
+  "word_en": "overseas",
+  "field": "example",
+  "old": "■ John often goes overseas for vacations.",
+  "new": "John often goes overseas for vacations."
+ },
+ {
+  "id": 737,
+  "word_en": "ruins",
+  "field": "example",
+  "old": "■I visited some interesting ruins in Greece.",
+  "new": "I visited some interesting ruins in Greece."
+ },
+ {
+  "id": 738,
+  "word_en": "scholar",
+  "field": "example",
+  "old": "■ The scholar knew much about art history.",
+  "new": "The scholar knew much about art history."
+ },
+ {
+  "id": 740,
+  "word_en": "volcano",
+  "field": "example",
+  "old": "■ When the volcano erupted, smoke and heat filled the air.",
+  "new": "When the volcano erupted, smoke and heat filled the air."
+ },
+ {
+  "id": 742,
+  "word_en": "bush",
+  "field": "definition",
+  "old": "A bush is a plant with many thin branches. It is smallerthan a tree.",
+  "new": "A bush is a plant with many thin branches. It is smaller than a tree."
+ },
+ {
+  "id": 742,
+  "word_en": "bush",
+  "field": "example",
+  "old": "■ My dad and I planted some small bushes around the house.",
+  "new": "My dad and I planted some small bushes around the house."
+ },
+ {
+  "id": 743,
+  "word_en": "capable",
+  "field": "example",
+  "old": "■ The Olympic athlete is capable of lifting a lot of weight.",
+  "new": "The Olympic athlete is capable of lifting a lot of weight."
+ },
+ {
+  "id": 744,
+  "word_en": "cheat",
+  "field": "example",
+  "old": "■ They cheated on the test by sharing answers.",
+  "new": "They cheated on the test by sharing answers."
+ },
+ {
+  "id": 746,
+  "word_en": "conclude",
+  "field": "example",
+  "old": "■ I saw crumbs on my dog’s face, so I concluded that he ate my cookie.",
+  "new": "I saw crumbs on my dog’s face, so I concluded that he ate my cookie."
+ },
+ {
+  "id": 747,
+  "word_en": "confident",
+  "field": "example",
+  "old": "■ She was confident she could climb the mountain due to her training.",
+  "new": "She was confident she could climb the mountain due to her training."
+ },
+ {
+  "id": 748,
+  "word_en": "considerable",
+  "field": "example",
+  "old": "■ They paid a considerable amount of money for that car.",
+  "new": "They paid a considerable amount of money for that car."
+ },
+ {
+  "id": 751,
+  "word_en": "delight",
+  "field": "example",
+  "old": "■ He felt such delight after getting a promotion at work.",
+  "new": "He felt such delight after getting a promotion at work."
+ },
+ {
+  "id": 759,
+  "word_en": "suspect",
+  "field": "example",
+  "old": "■ I suspect that those kids stole the money.",
+  "new": "I suspect that those kids stole the money."
+ },
+ {
+  "id": 765,
+  "word_en": "capital",
+  "field": "example",
+  "old": "\\Ne will visit the capital to learn about our government.",
+  "new": "We will visit the capital to learn about our government."
+ },
+ {
+  "id": 769,
+  "word_en": "disorder",
+  "field": "example",
+  "old": "■ The teacher’s desk had many papers in disorder.",
+  "new": "The teacher’s desk had many papers in disorder."
+ },
+ {
+  "id": 776,
+  "word_en": "reputation",
+  "field": "example",
+  "old": "> The doctor had a reputation for helping people.",
+  "new": "The doctor had a reputation for helping people."
+ },
+ {
+  "id": 788,
+  "word_en": "giant",
+  "field": "example",
+  "old": "■ The giant truck got in my way.",
+  "new": "The giant truck got in my way."
+ },
+ {
+  "id": 789,
+  "word_en": "impression",
+  "field": "example",
+  "old": "■ Most people’s first impression of Dr. Giani is that he is mean.",
+  "new": "Most people’s first impression of Dr. Giani is that he is mean."
+ },
+ {
+  "id": 790,
+  "word_en": "income",
+  "field": "example",
+  "old": "■ Her company pays her a fairly good income.",
+  "new": "Her company pays her a fairly good income."
+ },
+ {
+  "id": 794,
+  "word_en": "reveal",
+  "field": "example",
+  "old": "■I will reveal where I hid the candy bar.",
+  "new": "I will reveal where I hid the candy bar."
+ },
+ {
+  "id": 795,
+  "word_en": "rid",
+  "field": "example",
+  "old": "■ We rid our home of mice by using traps.",
+  "new": "We rid our home of mice by using traps."
+ },
+ {
+  "id": 800,
+  "word_en": "violent",
+  "field": "example",
+  "old": "> The man was put into jail because he was violent.",
+  "new": "The man was put into jail because he was violent."
+ },
+ {
+  "id": 805,
+  "word_en": "despite",
+  "field": "example",
+  "old": "■ We still played the game despite the cold weather.",
+  "new": "We still played the game despite the cold weather."
+ },
+ {
+  "id": 808,
+  "word_en": "fame",
+  "field": "example",
+  "old": "> He had fame and fortune, but he was not happy.",
+  "new": "He had fame and fortune, but he was not happy."
+ },
+ {
+  "id": 812,
+  "word_en": "geography",
+  "field": "example",
+  "old": "■ I had to draw a map for geography class.",
+  "new": "I had to draw a map for geography class."
+ },
+ {
+  "id": 819,
+  "word_en": "super",
+  "field": "definition",
+  "old": "My dad said I did a super Job cleaning the house.",
+  "new": "If something is super, it is very good."
+ },
+ {
+  "id": 819,
+  "word_en": "super",
+  "field": "example",
+  "old": "I learned the word super today.",
+  "new": "My dad said I did a super job cleaning the house."
+ },
+ {
+  "id": 819,
+  "word_en": "super",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 820,
+  "word_en": "wet",
+  "field": "definition",
+  "old": "The word wet is used in common English.",
+  "new": "If something is wet, it is covered with water or another liquid."
+ },
+ {
+  "id": 820,
+  "word_en": "wet",
+  "field": "example",
+  "old": "I learned the word wet today.",
+  "new": "My clothes were wet after I walked in the rain."
+ },
+ {
+  "id": 820,
+  "word_en": "wet",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 823,
+  "word_en": "bake",
+  "field": "example",
+  "old": "■ My sister is a good cook. She bakes delicious cakes.",
+  "new": "My sister is a good cook. She bakes delicious cakes."
+ },
+ {
+  "id": 824,
+  "word_en": "bean",
+  "field": "example",
+  "old": "■ There are many different kinds of beans to eat.",
+  "new": "There are many different kinds of beans to eat."
+ },
+ {
+  "id": 827,
+  "word_en": "debt",
+  "field": "example",
+  "old": "■ I have not paid my gas bill. I owe a debt to the gas company.",
+  "new": "I have not paid my gas bill. I owe a debt to the gas company."
+ },
+ {
+  "id": 829,
+  "word_en": "fault",
+  "field": "example",
+  "old": "■ It is my fault that the cat ran away. I left the door open.",
+  "new": "It is my fault that the cat ran away. I left the door open."
+ },
+ {
+  "id": 833,
+  "word_en": "insist",
+  "field": "example",
+  "old": "■ I insist that you try some of these cookies.",
+  "new": "I insist that you try some of these cookies."
+ },
+ {
+  "id": 836,
+  "word_en": "monitor",
+  "field": "example",
+  "old": "■ The teacher monitors the students when they take tests.",
+  "new": "The teacher monitors the students when they take tests."
+ },
+ {
+  "id": 837,
+  "word_en": "oppose",
+  "field": "example",
+  "old": "■I want to be a police officer because I oppose crime.",
+  "new": "I want to be a police officer because I oppose crime."
+ },
+ {
+  "id": 845,
+  "word_en": "consult",
+  "field": "example",
+  "old": "■I will consult my accountant to find a way to pay for my bills.",
+  "new": "I will consult my accountant to find a way to pay for my bills."
+ },
+ {
+  "id": 847,
+  "word_en": "fortune",
+  "field": "example",
+  "old": "■ I have good fortune when I play cards.",
+  "new": "I have good fortune when I play cards."
+ },
+ {
+  "id": 849,
+  "word_en": "hike",
+  "field": "example",
+  "old": "■ I always bring plenty of equipment with me when I hike.",
+  "new": "I always bring plenty of equipment with me when I hike."
+ },
+ {
+  "id": 850,
+  "word_en": "initial",
+  "field": "definition",
+  "old": "The word initial is used in common English.",
+  "new": "If something is initial, it happens at the beginning."
+ },
+ {
+  "id": 850,
+  "word_en": "initial",
+  "field": "example",
+  "old": "I learned the word initial today.",
+  "new": "My initial idea was to walk, but then I took the bus."
+ },
+ {
+  "id": 850,
+  "word_en": "initial",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 852,
+  "word_en": "lend",
+  "field": "example",
+  "old": "■ My sister lost her pen, so I will lend her mine.",
+  "new": "My sister lost her pen, so I will lend her mine."
+ },
+ {
+  "id": 855,
+  "word_en": "pride",
+  "field": "example",
+  "old": "> I take pride in getting good grades.",
+  "new": "I take pride in getting good grades."
+ },
+ {
+  "id": 859,
+  "word_en": "tiny",
+  "field": "example",
+  "old": "■ A baby’s hand is tiny.",
+  "new": "A baby’s hand is tiny."
+ },
+ {
+  "id": 860,
+  "word_en": "tutor",
+  "field": "definition",
+  "old": "The word tutor is used in common English.",
+  "new": "A tutor is a teacher who works with one student or a small group."
+ },
+ {
+  "id": 860,
+  "word_en": "tutor",
+  "field": "example",
+  "old": "I learned the word tutor today.",
+  "new": "My tutor helps me with math after school."
+ },
+ {
+  "id": 862,
+  "word_en": "blind",
+  "field": "example",
+  "old": "■ The blind man didn’t see the hole and almost fell in.",
+  "new": "The blind man didn’t see the hole and almost fell in."
+ },
+ {
+  "id": 864,
+  "word_en": "chat",
+  "field": "example",
+  "old": "■Even though they were far apart, the couple chatted every day.",
+  "new": "Even though they were far apart, the couple chatted every day."
+ },
+ {
+  "id": 866,
+  "word_en": "compose",
+  "field": "example",
+  "old": "■ Tonya composed her report using many sources of information.",
+  "new": "Tonya composed her report using many sources of information."
+ },
+ {
+  "id": 868,
+  "word_en": "exhaust",
+  "field": "example",
+  "old": "■ John exhausted himself by swimming all day.",
+  "new": "John exhausted himself by swimming all day."
+ },
+ {
+  "id": 869,
+  "word_en": "greenhouse",
+  "field": "example",
+  "old": "■ \\Ne have a small greenhouse in our backyard where we grow plants.",
+  "new": "We have a small greenhouse in our backyard where we grow plants."
+ },
+ {
+  "id": 871,
+  "word_en": "obvious",
+  "field": "example",
+  "old": "■ It was obvious that he was tired. He kept falling asleep.",
+  "new": "It was obvious that he was tired. He kept falling asleep."
+ },
+ {
+  "id": 876,
+  "word_en": "severe",
+  "field": "example",
+  "old": "> After hitting his hand with the hammer, Sam was in severe pain.",
+  "new": "After hitting his hand with the hammer, Sam was in severe pain."
+ },
+ {
+  "id": 877,
+  "word_en": "talent",
+  "field": "example",
+  "old": "■ Maria has a talent for playing the piano.",
+  "new": "Maria has a talent for playing the piano."
+ },
+ {
+  "id": 878,
+  "word_en": "thesis",
+  "field": "example",
+  "old": "■ She did not support her thesis very well.",
+  "new": "She did not support her thesis very well."
+ },
+ {
+  "id": 879,
+  "word_en": "uniform",
+  "field": "example",
+  "old": "> All the members of our marching band wear matching uniforms.",
+  "new": "All the members of our marching band wear matching uniforms."
+ },
+ {
+  "id": 880,
+  "word_en": "vision",
+  "field": "definition",
+  "old": "The word vision is used in common English.",
+  "new": "Vision is the ability to see."
+ },
+ {
+  "id": 880,
+  "word_en": "vision",
+  "field": "example",
+  "old": "I learned the word vision today.",
+  "new": "The doctor checked my vision with an eye chart."
+ },
+ {
+  "id": 883,
+  "word_en": "committee",
+  "field": "example",
+  "old": "■ The school’s committee agreed on a new dress code for students.",
+  "new": "The school’s committee agreed on a new dress code for students."
+ },
+ {
+  "id": 885,
+  "word_en": "crew",
+  "field": "example",
+  "old": "■My father has a crew. They help him build houses.",
+  "new": "My father has a crew. They help him build houses."
+ },
+ {
+  "id": 886,
+  "word_en": "devote",
+  "field": "example",
+  "old": "■ She devotes two hours a day to playing the piano.",
+  "new": "She devotes two hours a day to playing the piano."
+ },
+ {
+  "id": 887,
+  "word_en": "dig",
+  "field": "example",
+  "old": "■ My dog digs in the yard so he can hide his bones.",
+  "new": "My dog digs in the yard so he can hide his bones."
+ },
+ {
+  "id": 890,
+  "word_en": "double",
+  "field": "definition",
+  "old": "The word double is used in common English.",
+  "new": "If something is double, it is two times as much or has two parts."
+ },
+ {
+  "id": 890,
+  "word_en": "double",
+  "field": "example",
+  "old": "I learned the word double today.",
+  "new": "I ordered a double scoop of ice cream."
+ },
+ {
+  "id": 890,
+  "word_en": "double",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 893,
+  "word_en": "foundation",
+  "field": "example",
+  "old": "■ The foundation raised money to give scholarships to students.",
+  "new": "The foundation raised money to give scholarships to students."
+ },
+ {
+  "id": 895,
+  "word_en": "handle",
+  "field": "example",
+  "old": "> The pot is very hot. So pick it up by the handle.",
+  "new": "The pot is very hot. So pick it up by the handle."
+ },
+ {
+  "id": 896,
+  "word_en": "layer",
+  "field": "example",
+  "old": "■ There was a layer of snow on the tops of the houses this morning.",
+  "new": "There was a layer of snow on the tops of the houses this morning."
+ },
+ {
+  "id": 898,
+  "word_en": "smooth",
+  "field": "definition",
+  "old": "u:6] a.",
+  "new": "If something is smooth, it has no bumps."
+ },
+ {
+  "id": 898,
+  "word_en": "smooth",
+  "field": "example",
+  "old": "If something is smooth, it has no bumps.",
+  "new": "The road was smooth after it was fixed."
+ },
+ {
+  "id": 900,
+  "word_en": "unique",
+  "field": "definition",
+  "old": "k] adj.",
+  "new": "If people or things are unique, they are not like the others."
+ },
+ {
+  "id": 900,
+  "word_en": "unique",
+  "field": "example",
+  "old": "If people or things are unique, they are not like the others.",
+  "new": "Every snowflake is unique."
+ },
+ {
+  "id": 904,
+  "word_en": "emphasize",
+  "field": "example",
+  "old": "■ She emphasized the key points by circling them in red ink.",
+  "new": "She emphasized the key points by circling them in red ink."
+ },
+ {
+  "id": 910,
+  "word_en": "last",
+  "field": "example",
+  "old": "> The football match lasted for nearly two hours.",
+  "new": "The football match lasted for nearly two hours."
+ },
+ {
+  "id": 912,
+  "word_en": "moreover",
+  "field": "example",
+  "old": "■It’s cold outside. Moreover, the wind is very strong.",
+  "new": "It’s cold outside. Moreover, the wind is very strong."
+ },
+ {
+  "id": 914,
+  "word_en": "rational",
+  "field": "example",
+  "old": "> It is hard to think in a rational way when you are scared.",
+  "new": "It is hard to think in a rational way when you are scared."
+ },
+ {
+  "id": 924,
+  "word_en": "carriage",
+  "field": "example",
+  "old": "■ We took a carriage ride in the park.",
+  "new": "We took a carriage ride in the park."
+ },
+ {
+  "id": 929,
+  "word_en": "differ",
+  "field": "example",
+  "old": "> I differ from my brother: he is short, while I am tall.",
+  "new": "I differ from my brother: he is short, while I am tall."
+ },
+ {
+  "id": 933,
+  "word_en": "invent",
+  "field": "example",
+  "old": "■ My grandfather has invented some interesting things.",
+  "new": "My grandfather has invented some interesting things."
+ },
+ {
+  "id": 941,
+  "word_en": "ability",
+  "field": "example",
+  "old": "■ His swimming abilities let him cross the entire lake.",
+  "new": "His swimming abilities let him cross the entire lake."
+ },
+ {
+  "id": 946,
+  "word_en": "curious",
+  "field": "definition",
+  "old": "When you are curious about something, you want to know more about it, ■ I opened up the clock because I was curious about how it worked.",
+  "new": "When you are curious about something, you want to know more about it."
+ },
+ {
+  "id": 946,
+  "word_en": "curious",
+  "field": "example",
+  "old": "I learned the word curious today.",
+  "new": "I opened up the clock because I was curious about how it worked."
+ },
+ {
+  "id": 947,
+  "word_en": "delay",
+  "field": "example",
+  "old": "■ I was delayed at the airport for over two hours.",
+  "new": "I was delayed at the airport for over two hours."
+ },
+ {
+  "id": 948,
+  "word_en": "diary",
+  "field": "example",
+  "old": "■ I do not let anybody read my diary.",
+  "new": "I do not let anybody read my diary."
+ },
+ {
+  "id": 949,
+  "word_en": "element",
+  "field": "example",
+  "old": "Tackling an opponent is Johnny’s favorite element of American footbal",
+  "new": "Tackling an opponent is Johnny's favorite element of American football."
+ },
+ {
+  "id": 950,
+  "word_en": "faith",
+  "field": "example",
+  "old": "> The sick girl had faith in doctors. She knew they would make herbettet",
+  "new": "The sick girl had faith in doctors. She knew they would make her better."
+ },
+ {
+  "id": 951,
+  "word_en": "grain",
+  "field": "definition",
+  "old": "The farmer planted two fields of grain this year.",
+  "new": "Grain is the seed of plants like wheat, rice and corn."
+ },
+ {
+  "id": 951,
+  "word_en": "grain",
+  "field": "example",
+  "old": "r r",
+  "new": "The farmer planted two fields of grain this year."
+ },
+ {
+  "id": 954,
+  "word_en": "joy",
+  "field": "example",
+  "old": "■ I love baseball. I feel joy when I play.",
+  "new": "I love baseball. I feel joy when I play."
+ },
+ {
+  "id": 955,
+  "word_en": "label",
+  "field": "example",
+  "old": "■ The label on the back of your shirt will tell you what size it is.",
+  "new": "The label on the back of your shirt will tell you what size it is."
+ },
+ {
+  "id": 963,
+  "word_en": "beyond",
+  "field": "example",
+  "old": "■John’s house is beyond that lake.",
+  "new": "John’s house is beyond that lake."
+ },
+ {
+  "id": 965,
+  "word_en": "exclaim",
+  "field": "example",
+  "old": "■ “Look at her dress!” Sara exclaimed.",
+  "new": "“Look at her dress!” Sara exclaimed."
+ },
+ {
+  "id": 966,
+  "word_en": "extend",
+  "field": "example",
+  "old": "■ The boy extended his hand to catch the ball.",
+  "new": "The boy extended his hand to catch the ball."
+ },
+ {
+  "id": 968,
+  "word_en": "forbid",
+  "field": "example",
+  "old": "■ My father forbids watching TV while we’re eating dinner.",
+  "new": "My father forbids watching TV while we’re eating dinner."
+ },
+ {
+  "id": 970,
+  "word_en": "indeed",
+  "field": "example",
+  "old": "■ The birthday party was indeed fun last night.",
+  "new": "The birthday party was indeed fun last night."
+ },
+ {
+  "id": 971,
+  "word_en": "interpret",
+  "field": "example",
+  "old": "■ The woman interpreted what her co-worker was trying to say.",
+  "new": "The woman interpreted what her co-worker was trying to say."
+ },
+ {
+  "id": 972,
+  "word_en": "kindly",
+  "field": "example",
+  "old": "■ The stranger kindly cared for the hurt man.",
+  "new": "The stranger kindly cared for the hurt man."
+ },
+ {
+  "id": 973,
+  "word_en": "motive",
+  "field": "example",
+  "old": "■ His motive for studying so hard is to get into a good college.",
+  "new": "His motive for studying so hard is to get into a good college."
+ },
+ {
+  "id": 975,
+  "word_en": "origin",
+  "field": "example",
+  "old": "■ The origin of the honey that we eat is from a beehive.",
+  "new": "The origin of the honey that we eat is from a beehive."
+ },
+ {
+  "id": 977,
+  "word_en": "reject",
+  "field": "example",
+  "old": "■ The girl rejected the broken cup.",
+  "new": "The girl rejected the broken cup."
+ },
+ {
+  "id": 979,
+  "word_en": "stream",
+  "field": "definition",
+  "old": "The word stream is used in common English.",
+  "new": "A stream is a small, narrow river."
+ },
+ {
+  "id": 979,
+  "word_en": "stream",
+  "field": "example",
+  "old": "I learned the word stream today.",
+  "new": "The children played in the cool stream."
+ },
+ {
+  "id": 980,
+  "word_en": "tone",
+  "field": "definition",
+  "old": "The word tone is used in common English.",
+  "new": "A tone is the way a sound or a voice sounds."
+ },
+ {
+  "id": 980,
+  "word_en": "tone",
+  "field": "example",
+  "old": "I learned the word tone today.",
+  "new": "Her angry tone told me she was upset."
+ },
+ {
+  "id": 985,
+  "word_en": "detect",
+  "field": "example",
+  "old": "■ The boy ran to the kitchen when he detected the smell of cookies.",
+  "new": "The boy ran to the kitchen when he detected the smell of cookies."
+ },
+ {
+  "id": 988,
+  "word_en": "failure",
+  "field": "definition",
+  "old": "The word failure is used in common English.",
+  "new": "A failure is when someone or something does not succeed."
+ },
+ {
+  "id": 988,
+  "word_en": "failure",
+  "field": "example",
+  "old": "I learned the word failure today.",
+  "new": "The first test was a failure, so they tried again."
+ },
+ {
+  "id": 989,
+  "word_en": "gradual",
+  "field": "definition",
+  "old": "The word gradual is used in common English.",
+  "new": "If something is gradual, it happens slowly over a long time."
+ },
+ {
+  "id": 989,
+  "word_en": "gradual",
+  "field": "example",
+  "old": "I learned the word gradual today.",
+  "new": "There was a gradual change in the weather."
+ },
+ {
+  "id": 989,
+  "word_en": "gradual",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 990,
+  "word_en": "immigrant",
+  "field": "definition",
+  "old": "The word immigrant is used in common English.",
+  "new": "An immigrant is a person who comes to live in another country."
+ },
+ {
+  "id": 990,
+  "word_en": "immigrant",
+  "field": "example",
+  "old": "I learned the word immigrant today.",
+  "new": "Many immigrants came to the city to find work."
+ },
+ {
+  "id": 999,
+  "word_en": "retire",
+  "field": "example",
+  "old": "■ My father is sixty-five years old. He is about to retire from work.",
+  "new": "My father is sixty-five years old. He is about to retire from work."
+ },
+ {
+  "id": 1002,
+  "word_en": "awake",
+  "field": "example",
+  "old": "■ Sometimes I lay awake in bed because I am not tired.",
+  "new": "Sometimes I lay awake in bed because I am not tired."
+ },
+ {
+  "id": 1009,
+  "word_en": "mineral",
+  "field": "example",
+  "old": "■ Rocks are made up of different kinds of minerals.",
+  "new": "Rocks are made up of different kinds of minerals."
+ },
+ {
+  "id": 1014,
+  "word_en": "raw",
+  "field": "example",
+  "old": "> The company dumped raw sewage into the river.",
+  "new": "The company dumped raw sewage into the river."
+ },
+ {
+  "id": 1023,
+  "word_en": "arrest",
+  "field": "example",
+  "old": "■ The man was arrested for breaking the law.",
+  "new": "The man was arrested for breaking the law."
+ },
+ {
+  "id": 1026,
+  "word_en": "bucket",
+  "field": "definition",
+  "old": "A bucket is a round containerto put things in.",
+  "new": "A bucket is a round container to put things in."
+ },
+ {
+  "id": 1032,
+  "word_en": "qualify",
+  "field": "example",
+  "old": "■ He qualified to go to the final match by beating the opponent.",
+  "new": "He qualified to go to the final match by beating the opponent."
+ },
+ {
+  "id": 1034,
+  "word_en": "resume",
+  "field": "example",
+  "old": "> I put the newspaper down to eat breakfast. Then I resumed reading.",
+  "new": "I put the newspaper down to eat breakfast. Then I resumed reading."
+ },
+ {
+  "id": 1037,
+  "word_en": "somewhat",
+  "field": "example",
+  "old": "■ James was somewhat upset when he had to move some boxes.",
+  "new": "James was somewhat upset when he had to move some boxes."
+ },
+ {
+  "id": 1040,
+  "word_en": "yard",
+  "field": "example",
+  "old": "■ The girls jumped rope in the yard.",
+  "new": "The girls jumped rope in the yard."
+ },
+ {
+  "id": 1047,
+  "word_en": "distinguish",
+  "field": "example",
+  "old": "> The twins look exactly the same. It is hard to distinguish between them.",
+  "new": "The twins look exactly the same. It is hard to distinguish between them."
+ },
+ {
+  "id": 1055,
+  "word_en": "shortage",
+  "field": "example",
+  "old": "■ Since there was a shortage of food, people were hungry.",
+  "new": "Since there was a shortage of food, people were hungry."
+ },
+ {
+  "id": 1058,
+  "word_en": "substance",
+  "field": "example",
+  "old": "■ Water is an important substance for all living things.",
+  "new": "Water is an important substance for all living things."
+ },
+ {
+  "id": 1065,
+  "word_en": "fantastic",
+  "field": "example",
+  "old": "■ The student did a fantastic job on his project and got an award.",
+  "new": "The student did a fantastic job on his project and got an award."
+ },
+ {
+  "id": 1071,
+  "word_en": "marvel",
+  "field": "example",
+  "old": "> 1/1/e marveled at her excellent piano playing.",
+  "new": "We marveled at her excellent piano playing."
+ },
+ {
+  "id": 1073,
+  "word_en": "overcome",
+  "field": "example",
+  "old": "■ She overcame her shyness and spoke in front of the class.",
+  "new": "She overcame her shyness and spoke in front of the class."
+ },
+ {
+  "id": 1075,
+  "word_en": "regret",
+  "field": "example",
+  "old": "> I regret that I was mean to my sister.",
+  "new": "I regret that I was mean to my sister."
+ },
+ {
+  "id": 1077,
+  "word_en": "sufficient",
+  "field": "example",
+  "old": "> After eating a sufficient amount of food, I left the table.",
+  "new": "After eating a sufficient amount of food, I left the table."
+ },
+ {
+  "id": 1083,
+  "word_en": "bowl",
+  "field": "example",
+  "old": "> I ate a bowl of cereal for breakfast.",
+  "new": "I ate a bowl of cereal for breakfast."
+ },
+ {
+  "id": 1085,
+  "word_en": "cash",
+  "field": "example",
+  "old": "■ I was able to save up enough cash to buy my mother a gift.",
+  "new": "I was able to save up enough cash to buy my mother a gift."
+ },
+ {
+  "id": 1088,
+  "word_en": "elder",
+  "field": "definition",
+  "old": "An elder is a person who is olderthan the people around them.",
+  "new": "An elder is a person who is older than the people around them."
+ },
+ {
+  "id": 1088,
+  "word_en": "elder",
+  "field": "example",
+  "old": "■ Uncle Ray is my elder so I always try to be respectful.",
+  "new": "Uncle Ray is my elder so I always try to be respectful."
+ },
+ {
+  "id": 1090,
+  "word_en": "fence",
+  "field": "definition",
+  "old": "The word fence is used in common English.",
+  "new": "A fence is a wall made of wood or metal around an area of land."
+ },
+ {
+  "id": 1090,
+  "word_en": "fence",
+  "field": "example",
+  "old": "I learned the word fence today.",
+  "new": "The dog jumped over the fence."
+ },
+ {
+  "id": 1091,
+  "word_en": "inspire",
+  "field": "example",
+  "old": "> I was inspired to write a poem after watching the sunrise.",
+  "new": "I was inspired to write a poem after watching the sunrise."
+ },
+ {
+  "id": 1098,
+  "word_en": "vehicle",
+  "field": "example",
+  "old": "> A ferry is a vehicle that takes people from one island to another.",
+  "new": "A ferry is a vehicle that takes people from one island to another."
+ },
+ {
+  "id": 1100,
+  "word_en": "yell",
+  "field": "example",
+  "old": "■ The coach yelled at his team for their poor performance.",
+  "new": "The coach yelled at his team for their poor performance."
+ },
+ {
+  "id": 1105,
+  "word_en": "cotton",
+  "field": "example",
+  "old": "■I like to wear clothes made from cotton in the summer.",
+  "new": "I like to wear clothes made from cotton in the summer."
+ },
+ {
+  "id": 1106,
+  "word_en": "crash",
+  "field": "example",
+  "old": "■ There was a loud noise when the car crashed into the tree.",
+  "new": "There was a loud noise when the car crashed into the tree."
+ },
+ {
+  "id": 1110,
+  "word_en": "fuel",
+  "field": "definition",
+  "old": "The word fuel is used in common English.",
+  "new": "Fuel is something like gas or coal that is burned to make power or heat."
+ },
+ {
+  "id": 1110,
+  "word_en": "fuel",
+  "field": "example",
+  "old": "I learned the word fuel today.",
+  "new": "The car stopped because it ran out of fuel."
+ },
+ {
+  "id": 1113,
+  "word_en": "loss",
+  "field": "example",
+  "old": "> I suffered a big loss while I was gambling.",
+  "new": "I suffered a big loss while I was gambling."
+ },
+ {
+  "id": 1116,
+  "word_en": "shut",
+  "field": "example",
+  "old": "■ Please shut the door; the air outside is cold.",
+  "new": "Please shut the door; the air outside is cold."
+ },
+ {
+  "id": 1122,
+  "word_en": "bold",
+  "field": "example",
+  "old": "■ The bold man climbed the high mountain.",
+  "new": "The bold man climbed the high mountain."
+ },
+ {
+  "id": 1124,
+  "word_en": "cardinal",
+  "field": "example",
+  "old": "■ Raising your hand in the classroom before you speak is a cardinal rule.",
+  "new": "Raising your hand in the classroom before you speak is a cardinal rule."
+ },
+ {
+  "id": 1126,
+  "word_en": "expose",
+  "field": "example",
+  "old": "■ He took off his shirt exposing his costume.",
+  "new": "He took off his shirt exposing his costume."
+ },
+ {
+  "id": 1130,
+  "word_en": "jail",
+  "field": "example",
+  "old": "■ The thief was caught and sent to jail for ten years.",
+  "new": "The thief was caught and sent to jail for ten years."
+ },
+ {
+  "id": 1141,
+  "word_en": "accompany",
+  "field": "example",
+  "old": "■ My brothers accompanied me to the movie.",
+  "new": "My brothers accompanied me to the movie."
+ },
+ {
+  "id": 1144,
+  "word_en": "breath",
+  "field": "example",
+  "old": "■ You can’t take a breath under water.",
+  "new": "You can’t take a breath under water."
+ },
+ {
+  "id": 1146,
+  "word_en": "cast",
+  "field": "example",
+  "old": "■ The fisherman cast his line into the water.",
+  "new": "The fisherman cast his line into the water."
+ },
+ {
+  "id": 1149,
+  "word_en": "inn",
+  "field": "definition",
+  "old": "n] n.",
+  "new": "An inn is a place where travelers can rest and eat."
+ },
+ {
+  "id": 1149,
+  "word_en": "inn",
+  "field": "example",
+  "old": "An inn is a place where travelers can rest and eat.",
+  "new": "We stayed at a small inn by the road."
+ },
+ {
+  "id": 1150,
+  "word_en": "net",
+  "field": "definition",
+  "old": "The word net is used in common English.",
+  "new": "A net is a material made of strings with spaces between them."
+ },
+ {
+  "id": 1150,
+  "word_en": "net",
+  "field": "example",
+  "old": "I learned the word net today.",
+  "new": "The fisherman caught many fish in his net."
+ },
+ {
+  "id": 1152,
+  "word_en": "pot",
+  "field": "definition",
+  "old": "■ Don’t touch the pot on the stove. It’s hot.",
+  "new": "A pot is a deep, round container used for cooking."
+ },
+ {
+  "id": 1152,
+  "word_en": "pot",
+  "field": "example",
+  "old": "I learned the word pot today.",
+  "new": "Don't touch the pot on the stove. It's hot."
+ },
+ {
+  "id": 1157,
+  "word_en": "tight",
+  "field": "example",
+  "old": "■ The knots were too tight to untie.",
+  "new": "The knots were too tight to untie."
+ },
+ {
+  "id": 1163,
+  "word_en": "clay",
+  "field": "example",
+  "old": "■ She made a bowl out of the clay.",
+  "new": "She made a bowl out of the clay."
+ },
+ {
+  "id": 1165,
+  "word_en": "curtain",
+  "field": "example",
+  "old": "■ She opened the curtains to let light into the room.",
+  "new": "She opened the curtains to let light into the room."
+ },
+ {
+  "id": 1167,
+  "word_en": "feather",
+  "field": "example",
+  "old": "■ That bird has orange feathers on its chest.",
+  "new": "That bird has orange feathers on its chest."
+ },
+ {
+  "id": 1172,
+  "word_en": "ideal",
+  "field": "example",
+  "old": "■ This house is an ideal place for my family. It has everything we need.",
+  "new": "This house is an ideal place for my family. It has everything we need."
+ },
+ {
+  "id": 1175,
+  "word_en": "obtain",
+  "field": "example",
+  "old": "> After I passed the test, I obtained my driver’s license.",
+  "new": "After I passed the test, I obtained my driver’s license."
+ },
+ {
+  "id": 1177,
+  "word_en": "romantic",
+  "field": "example",
+  "old": "> The young couple went to see a romantic movie.",
+  "new": "The young couple went to see a romantic movie."
+ },
+ {
+  "id": 1180,
+  "word_en": "wheel",
+  "field": "definition",
+  "old": "n.",
+  "new": "A wheel is a round thing on a vehicle that turns when it moves."
+ },
+ {
+  "id": 1180,
+  "word_en": "wheel",
+  "field": "example",
+  "old": "A wheel is a round thing on a vehicle that turns when it moves.",
+  "new": "My bike has a flat wheel."
+ },
+ {
+  "id": 1181,
+  "word_en": "appeal",
+  "field": "example",
+  "old": "■Sleeping all day appeals to me, but I have to go to school.",
+  "new": "Sleeping all day appeals to me, but I have to go to school."
+ },
+ {
+  "id": 1188,
+  "word_en": "fare",
+  "field": "example",
+  "old": "■ Since he is a senior, my grandfather pays a low fare for the bus.",
+  "new": "Since he is a senior, my grandfather pays a low fare for the bus."
+ },
+ {
+  "id": 1195,
+  "word_en": "quarter",
+  "field": "example",
+  "old": "■ He paid a quarter for the candy.",
+  "new": "He paid a quarter for the candy."
+ },
+ {
+  "id": 1198,
+  "word_en": "temporary",
+  "field": "example",
+  "old": "■ This car is only temporary; I’ll get a new one soon.",
+  "new": "This car is only temporary; I’ll get a new one soon."
+ },
+ {
+  "id": 1200,
+  "word_en": "urge",
+  "field": "example",
+  "old": "■ He urged them to believe his story.",
+  "new": "He urged them to believe his story."
+ },
+ {
+  "id": 1203,
+  "word_en": "blacksmith",
+  "field": "example",
+  "old": "The blacksmith pounded the piece o f metal until it was flat.",
+  "new": "The blacksmith pounded the piece of metal until it was flat."
+ },
+ {
+  "id": 1208,
+  "word_en": "exceed",
+  "field": "example",
+  "old": "Since I exceeded my limit, I decided to get rid o f my credit cards.",
+  "new": "Since I exceeded my limit, I decided to get rid of my credit cards."
+ },
+ {
+  "id": 1211,
+  "word_en": "iron",
+  "field": "example",
+  "old": "The horse had shoes made o f iron.",
+  "new": "The horse had shoes made of iron."
+ },
+ {
+  "id": 1212,
+  "word_en": "ladder",
+  "field": "example",
+  "old": "He used a ladder to climb to the top o f his tree house.",
+  "new": "He used a ladder to climb to the top of his tree house."
+ },
+ {
+  "id": 1216,
+  "word_en": "preach",
+  "field": "example",
+  "old": "I learned the word preach today.",
+  "new": "The priest preached to the people in the church."
+ },
+ {
+  "id": 1217,
+  "word_en": "prosper",
+  "field": "example",
+  "old": "Frank’s new business finally prospered after many years o f hard work.",
+  "new": "Frank’s new business finally prospered after many years of hard work."
+ },
+ {
+  "id": 1222,
+  "word_en": "awkward",
+  "field": "definition",
+  "old": "j",
+  "new": "If something is awkward, it is embarrassing and uncomfortable."
+ },
+ {
+  "id": 1222,
+  "word_en": "awkward",
+  "field": "example",
+  "old": "If something is awkward, it is embarrassing and uncomfortable.",
+  "new": "There was an awkward silence after his joke."
+ },
+ {
+  "id": 1227,
+  "word_en": "hatred",
+  "field": "example",
+  "old": "I have a hatred for the taste o f medicine.",
+  "new": "I have a hatred for the taste of medicine."
+ },
+ {
+  "id": 1228,
+  "word_en": "hut",
+  "field": "definition",
+  "old": "A hut is a house made of wood, grass, or mud that has only one ortwo rooms.",
+  "new": "A hut is a house made of wood, grass, or mud that has only one or two rooms."
+ },
+ {
+  "id": 1235,
+  "word_en": "repay",
+  "field": "example",
+  "old": "She repaid her friend for all o f his hard work with a small gift.",
+  "new": "She repaid her friend for all of his hard work with a small gift."
+ },
+ {
+  "id": 1240,
+  "word_en": "wheat",
+  "field": "example",
+  "old": "The field o f golden wheat was ready to be harvested.",
+  "new": "The field of golden wheat was ready to be harvested."
+ },
+ {
+  "id": 1241,
+  "word_en": "alley",
+  "field": "definition",
+  "old": "bolta",
+  "new": "An alley is a narrow street between buildings."
+ },
+ {
+  "id": 1241,
+  "word_en": "alley",
+  "field": "example",
+  "old": "hazillashmoq",
+  "new": "The cat ran down the dark alley."
+ },
+ {
+  "id": 1246,
+  "word_en": "disgrace",
+  "field": "example",
+  "old": "He felt a sense o f disgrace after failing his big exam.",
+  "new": "He felt a sense of disgrace after failing his big exam."
+ },
+ {
+  "id": 1268,
+  "word_en": "eclipse",
+  "field": "example",
+  "old": "A complete eclipse o f the sun is a very rare occurrence.",
+  "new": "A complete eclipse of the sun is a very rare occurrence."
+ },
+ {
+  "id": 1272,
+  "word_en": "mankind",
+  "field": "example",
+  "old": "All o f mankind has to work to make this a better world.",
+  "new": "All of mankind has to work to make this a better world."
+ },
+ {
+  "id": 1282,
+  "word_en": "cemetery",
+  "field": "example",
+  "old": "Some people are scared o f cemeteries.",
+  "new": "Some people are scared of cemeteries."
+ },
+ {
+  "id": 1288,
+  "word_en": "inhabitant",
+  "field": "example",
+  "old": "The number o f inhabitants in the countryside is increasing.",
+  "new": "The number of inhabitants in the countryside is increasing."
+ },
+ {
+  "id": 1294,
+  "word_en": "scare",
+  "field": "example",
+  "old": "I was scared by the sight o f the monster.",
+  "new": "I was scared by the sight of the monster."
+ },
+ {
+  "id": 1299,
+  "word_en": "thrill",
+  "field": "example",
+  "old": "The boys enjoy the thrill o f surfing a big wave.",
+  "new": "The boys enjoy the thrill of surfing a big wave."
+ },
+ {
+  "id": 1302,
+  "word_en": "broadcast",
+  "field": "example",
+  "old": "\\Ne watched the broadcast o f the local news on 7V.",
+  "new": "We watched the broadcast of the local news on TV."
+ },
+ {
+  "id": 1303,
+  "word_en": "bulletin",
+  "field": "example",
+  "old": "There was a live bulletin reporting on the economy o f the city.",
+  "new": "There was a live bulletin reporting on the economy of the city."
+ },
+ {
+  "id": 1308,
+  "word_en": "district",
+  "field": "example",
+  "old": "I live in a residential district o f Seattle, Washington.",
+  "new": "I live in a residential district of Seattle, Washington."
+ },
+ {
+  "id": 1312,
+  "word_en": "grasp",
+  "field": "example",
+  "old": "He grasped the bag o f money tightly.",
+  "new": "He grasped the bag of money tightly."
+ },
+ {
+  "id": 1313,
+  "word_en": "rear",
+  "field": "example",
+  "old": "The man loaded the rear o f his truck with boxes.",
+  "new": "The man loaded the rear of his truck with boxes."
+ },
+ {
+  "id": 1317,
+  "word_en": "tap",
+  "field": "example",
+  "old": "He tapped the keys o f the keyboard to write a short word.",
+  "new": "He tapped the keys of the keyboard to write a short word."
+ },
+ {
+  "id": 1318,
+  "word_en": "tremendous",
+  "field": "example",
+  "old": "The Earth’s oceans are filled with a tremendous amount o f water.",
+  "new": "The Earth’s oceans are filled with a tremendous amount of water."
+ },
+ {
+  "id": 1319,
+  "word_en": "underneath",
+  "field": "example",
+  "old": "The roots o f a tree are located underneath the ground.",
+  "new": "The roots of a tree are located underneath the ground."
+ },
+ {
+  "id": 1322,
+  "word_en": "ambitious",
+  "field": "definition",
+  "old": "The word ambitious is used in common English.",
+  "new": "If someone is ambitious, they really want to be successful."
+ },
+ {
+  "id": 1322,
+  "word_en": "ambitious",
+  "field": "example",
+  "old": "I learned the word ambitious today.",
+  "new": "The ambitious student wanted to become a doctor."
+ },
+ {
+  "id": 1322,
+  "word_en": "ambitious",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 1333,
+  "word_en": "mayor",
+  "field": "example",
+  "old": "The mayor o f my hometown is quite a powerful speaker.",
+  "new": "The mayor of my hometown is quite a powerful speaker."
+ },
+ {
+  "id": 1347,
+  "word_en": "couch",
+  "field": "example",
+  "old": "Kim and M artin’s new couch was very expensive.",
+  "new": "Kim and Martin's new couch was very expensive."
+ },
+ {
+  "id": 1351,
+  "word_en": "highlands",
+  "field": "definition",
+  "old": "The word highlands is used in common English.",
+  "new": "Highlands are high areas of land, usually with mountains."
+ },
+ {
+  "id": 1351,
+  "word_en": "highlands",
+  "field": "example",
+  "old": "I learned the word highlands today.",
+  "new": "The man had a small home in the highlands."
+ },
+ {
+  "id": 1351,
+  "word_en": "highlands",
+  "field": "word_uz",
+  "old": "I",
+  "new": "tog'li hudud, baland yerlar"
+ },
+ {
+  "id": 1352,
+  "word_en": "ivory",
+  "field": "definition",
+  "old": "The word ivory is used in common English.",
+  "new": "Ivory is a white, hard substance that comes from elephants."
+ },
+ {
+  "id": 1352,
+  "word_en": "ivory",
+  "field": "example",
+  "old": "I learned the word ivory today.",
+  "new": "The elephant's long ivory tusks looked very impressive."
+ },
+ {
+  "id": 1352,
+  "word_en": "ivory",
+  "field": "word_uz",
+  "old": "EI",
+  "new": "fil suyagi"
+ },
+ {
+  "id": 1353,
+  "word_en": "mill",
+  "field": "definition",
+  "old": "The word mill is used in common English.",
+  "new": "A mill is a building where flour is made."
+ },
+ {
+  "id": 1353,
+  "word_en": "mill",
+  "field": "example",
+  "old": "I learned the word mill today.",
+  "new": "The farmer took his wheat to the mill."
+ },
+ {
+  "id": 1353,
+  "word_en": "mill",
+  "field": "word_uz",
+  "old": "highlands [hailand] n.",
+  "new": "tegirmon"
+ },
+ {
+  "id": 1354,
+  "word_en": "needle",
+  "field": "definition",
+  "old": "The word needle is used in common English.",
+  "new": "A needle is a thin metal tool with a hole at one end, used for sewing."
+ },
+ {
+  "id": 1354,
+  "word_en": "needle",
+  "field": "example",
+  "old": "I learned the word needle today.",
+  "new": "She put a red thread through the needle."
+ },
+ {
+  "id": 1354,
+  "word_en": "needle",
+  "field": "word_uz",
+  "old": "The highlands are high areas of land, usually with mountains.",
+  "new": "igna"
+ },
+ {
+  "id": 1355,
+  "word_en": "polish",
+  "field": "definition",
+  "old": "The word polish is used in common English.",
+  "new": "To polish something is to rub it until it is clean and shiny."
+ },
+ {
+  "id": 1355,
+  "word_en": "polish",
+  "field": "example",
+  "old": "I learned the word polish today.",
+  "new": "He polished his shoes before the wedding."
+ },
+ {
+  "id": 1355,
+  "word_en": "polish",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1355,
+  "word_en": "polish",
+  "field": "word_uz",
+  "old": "-*■ The man had a small home in the highlands.",
+  "new": "sayqallamoq, yaltiratmoq"
+ },
+ {
+  "id": 1356,
+  "word_en": "sew",
+  "field": "definition",
+  "old": "The word sew is used in common English.",
+  "new": "To sew means to join pieces of cloth together using a needle and thread."
+ },
+ {
+  "id": 1356,
+  "word_en": "sew",
+  "field": "example",
+  "old": "I learned the word sew today.",
+  "new": "My grandmother sewed a button back onto my coat."
+ },
+ {
+  "id": 1356,
+  "word_en": "sew",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1356,
+  "word_en": "sew",
+  "field": "word_uz",
+  "old": "ivory [aivari] n.",
+  "new": "tikmoq"
+ },
+ {
+  "id": 1357,
+  "word_en": "shed",
+  "field": "definition",
+  "old": "The word shed is used in common English.",
+  "new": "A shed is a small building used for keeping tools or other things."
+ },
+ {
+  "id": 1357,
+  "word_en": "shed",
+  "field": "example",
+  "old": "I learned the word shed today.",
+  "new": "We keep our garden tools in the shed."
+ },
+ {
+  "id": 1357,
+  "word_en": "shed",
+  "field": "word_uz",
+  "old": "Ivory is a white, hard substance that comes from elephants.",
+  "new": "omborxona, saroycha"
+ },
+ {
+  "id": 1358,
+  "word_en": "thread",
+  "field": "definition",
+  "old": "The word thread is used in common English.",
+  "new": "Thread is a long, thin string used for sewing."
+ },
+ {
+  "id": 1358,
+  "word_en": "thread",
+  "field": "example",
+  "old": "I learned the word thread today.",
+  "new": "She needed a blue thread to fix her dress."
+ },
+ {
+  "id": 1358,
+  "word_en": "thread",
+  "field": "word_uz",
+  "old": "-> The elephant’s long ivory tusks looked very impressive.",
+  "new": "ip"
+ },
+ {
+  "id": 1359,
+  "word_en": "trim",
+  "field": "definition",
+  "old": "The word trim is used in common English.",
+  "new": "To trim something is to cut a small amount off it to make it neat."
+ },
+ {
+  "id": 1359,
+  "word_en": "trim",
+  "field": "example",
+  "old": "I learned the word trim today.",
+  "new": "The barber trimmed my hair."
+ },
+ {
+  "id": 1359,
+  "word_en": "trim",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1359,
+  "word_en": "trim",
+  "field": "word_uz",
+  "old": "mill [mil] n.",
+  "new": "qirqib tekislamoq"
+ },
+ {
+  "id": 1360,
+  "word_en": "upwards",
+  "field": "definition",
+  "old": "The word upwards is used in common English.",
+  "new": "If something moves upwards, it moves toward a higher place."
+ },
+ {
+  "id": 1360,
+  "word_en": "upwards",
+  "field": "example",
+  "old": "I learned the word upwards today.",
+  "new": "The balloon floated upwards into the sky."
+ },
+ {
+  "id": 1360,
+  "word_en": "upwards",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adverb"
+ },
+ {
+  "id": 1360,
+  "word_en": "upwards",
+  "field": "word_uz",
+  "old": "A mill is a building where flour is made.",
+  "new": "yuqoriga"
+ },
+ {
+  "id": 1363,
+  "word_en": "boast",
+  "field": "example",
+  "old": "We all became tired o f listening to him boast about himself all day.",
+  "new": "We all became tired of listening to him boast about himself all day."
+ },
+ {
+  "id": 1366,
+  "word_en": "carbohydrate",
+  "field": "example",
+  "old": "Carbohydrates like rice are a good source o f energy for active people.",
+  "new": "Carbohydrates like rice are a good source of energy for active people."
+ },
+ {
+  "id": 1367,
+  "word_en": "crawl",
+  "field": "definition",
+  "old": "The word crawl is used in common English.",
+  "new": "To crawl is to move on your hands and knees."
+ },
+ {
+  "id": 1367,
+  "word_en": "crawl",
+  "field": "example",
+  "old": "I learned the word crawl today.",
+  "new": "The baby crawled across the floor."
+ },
+ {
+  "id": 1367,
+  "word_en": "crawl",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1370,
+  "word_en": "dominant",
+  "field": "definition",
+  "old": "When someone or something is dominant, they are strongerthan others.",
+  "new": "When someone or something is dominant, they are stronger than others."
+ },
+ {
+  "id": 1370,
+  "word_en": "dominant",
+  "field": "example",
+  "old": "The gorilla is one o f the dominant animals in the jungle.",
+  "new": "The gorilla is one of the dominant animals in the jungle."
+ },
+ {
+  "id": 1381,
+  "word_en": "absence",
+  "field": "example",
+  "old": "There is an absence o f sand in the hourglass.",
+  "new": "There is an absence of sand in the hourglass."
+ },
+ {
+  "id": 1399,
+  "word_en": "wagon",
+  "field": "example",
+  "old": "He used his wagon to carry some o f his gifts.",
+  "new": "He used his wagon to carry some of his gifts."
+ },
+ {
+  "id": 1401,
+  "word_en": "abnormal",
+  "field": "example",
+  "old": "Her idea o f art is a bit too abnormal for me.",
+  "new": "Her idea of art is a bit too abnormal for me."
+ },
+ {
+  "id": 1402,
+  "word_en": "bamboo",
+  "field": "example",
+  "old": "Outside his home, there is a lot o f bamboo.",
+  "new": "Outside his home, there is a lot of bamboo."
+ },
+ {
+  "id": 1405,
+  "word_en": "dialect",
+  "field": "example",
+  "old": "People from the U.K. have a different dialect o f English from those in the I]",
+  "new": "People from the U.K. have a different dialect of English from those in the U.S."
+ },
+ {
+  "id": 1408,
+  "word_en": "ecosystem",
+  "field": "example",
+  "old": "The river’s ecosystem not only includes fish but other insects and plants l|",
+  "new": "The river's ecosystem not only includes fish but other insects and plants."
+ },
+ {
+  "id": 1410,
+  "word_en": "impatient",
+  "field": "example",
+  "old": "Bob was so im patient that he could barely wait for the light to turn green.",
+  "new": "Bob was so impatient that he could barely wait for the light to turn green."
+ },
+ {
+  "id": 1418,
+  "word_en": "pursuit",
+  "field": "example",
+  "old": "The dinosaur was in pursuit o f the caveman.",
+  "new": "The dinosaur was in pursuit of the caveman."
+ },
+ {
+  "id": 1419,
+  "word_en": "recite",
+  "field": "example",
+  "old": "Katie recited the Pledge o f Allegiance in class.",
+  "new": "Katie recited the Pledge of Allegiance in class."
+ },
+ {
+  "id": 1421,
+  "word_en": "anticipate",
+  "field": "example",
+  "old": "Carrie anticipated the arrival o f her baby.",
+  "new": "Carrie anticipated the arrival of her baby."
+ },
+ {
+  "id": 1428,
+  "word_en": "dissolve",
+  "field": "example",
+  "old": "I dissolved the p ill in a glass o f water.",
+  "new": "I dissolved the pill in a glass of water."
+ },
+ {
+  "id": 1431,
+  "word_en": "germ",
+  "field": "definition",
+  "old": "The word germ is used in common English.",
+  "new": "A germ is a very small living thing that can make people sick."
+ },
+ {
+  "id": 1431,
+  "word_en": "germ",
+  "field": "example",
+  "old": "I learned the word germ today.",
+  "new": "Wash your hands to get rid of germs."
+ },
+ {
+  "id": 1433,
+  "word_en": "puff",
+  "field": "example",
+  "old": "A p u ff o f smoke came from the burnt match.",
+  "new": "A puff of smoke came from the burnt match."
+ },
+ {
+  "id": 1435,
+  "word_en": "scatter",
+  "field": "example",
+  "old": "I accidentally scattered all o f my pills.",
+  "new": "I accidentally scattered all of my pills."
+ },
+ {
+  "id": 1436,
+  "word_en": "scent",
+  "field": "example",
+  "old": "Julie enjoyed the scent o f the flowers.",
+  "new": "Julie enjoyed the scent of the flowers."
+ },
+ {
+  "id": 1440,
+  "word_en": "triumph",
+  "field": "example",
+  "old": "He raised the award in triumph at the end o f his speech.",
+  "new": "He raised the award in triumph at the end of his speech."
+ },
+ {
+  "id": 1443,
+  "word_en": "bullet",
+  "field": "definition",
+  "old": "The word bullet is used in common English.",
+  "new": "A bullet is a small piece of metal that is shot from a gun."
+ },
+ {
+  "id": 1443,
+  "word_en": "bullet",
+  "field": "example",
+  "old": "I learned the word bullet today.",
+  "new": "The bullet hit the center of the target."
+ },
+ {
+  "id": 1445,
+  "word_en": "drift",
+  "field": "example",
+  "old": "The large chunk o f ice drifted in the water.",
+  "new": "The large chunk of ice drifted in the water."
+ },
+ {
+  "id": 1447,
+  "word_en": "fountain",
+  "field": "example",
+  "old": "There was a beautiful fountain in the middle o f the park.",
+  "new": "There was a beautiful fountain in the middle of the park."
+ },
+ {
+  "id": 1456,
+  "word_en": "trigger",
+  "field": "example",
+  "old": "The man had his finger on the trigger o f the gun.",
+  "new": "The man had his finger on the trigger of the gun."
+ },
+ {
+  "id": 1462,
+  "word_en": "assure",
+  "field": "definition",
+  "old": "To assure someone is to tell them something is true to make them less worrif",
+  "new": "To assure someone is to tell them something is true to make them less worried."
+ },
+ {
+  "id": 1467,
+  "word_en": "crown",
+  "field": "example",
+  "old": "The crown is made o f gold.",
+  "new": "The crown is made of gold."
+ },
+ {
+  "id": 1470,
+  "word_en": "emperor",
+  "field": "example",
+  "old": "The emperor Julius Caesar was in control o f ancient Rome.",
+  "new": "The emperor Julius Caesar was in control of ancient Rome."
+ },
+ {
+  "id": 1486,
+  "word_en": "diameter",
+  "field": "example",
+  "old": "The diameter o f the tree was about 22 centimeters.",
+  "new": "The diameter of the tree was about 22 centimeters."
+ },
+ {
+  "id": 1487,
+  "word_en": "exploit",
+  "field": "example",
+  "old": "The company exploits their workers and makes them stay 12 hours a doy.|",
+  "new": "The company exploits their workers and makes them stay 12 hours a day."
+ },
+ {
+  "id": 1488,
+  "word_en": "famine",
+  "field": "example",
+  "old": "The farmers couldn’t grow any food on the dry soil, so there wasafamm",
+  "new": "The farmers couldn't grow any food on the dry soil, so there was a famine."
+ },
+ {
+  "id": 1489,
+  "word_en": "harvest",
+  "field": "example",
+  "old": "They had a lot o f wheat from the last harvest.",
+  "new": "They had a lot of wheat from the last harvest."
+ },
+ {
+  "id": 1491,
+  "word_en": "nut",
+  "field": "definition",
+  "old": "The word nut is used in common English.",
+  "new": "A nut is a hard seed or fruit that comes from some trees and bushes."
+ },
+ {
+  "id": 1491,
+  "word_en": "nut",
+  "field": "example",
+  "old": "I learned the word nut today.",
+  "new": "To eat a nut, first you have to crack its shell."
+ },
+ {
+  "id": 1491,
+  "word_en": "nut",
+  "field": "word_uz",
+  "old": "nut [nM] n.",
+  "new": "yong'oq"
+ },
+ {
+  "id": 1492,
+  "word_en": "pardon",
+  "field": "definition",
+  "old": "The word pardon is used in common English.",
+  "new": "To pardon is a way to ask someone to repeat what was said before."
+ },
+ {
+  "id": 1492,
+  "word_en": "pardon",
+  "field": "example",
+  "old": "I learned the word pardon today.",
+  "new": "Pardon me, teacher, but could you repeat what you just said?"
+ },
+ {
+  "id": 1492,
+  "word_en": "pardon",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1492,
+  "word_en": "pardon",
+  "field": "word_uz",
+  "old": "A nut is a hard seed or fruit that comes from some trees and bushes.",
+  "new": "kechirmoq; \"Pardon?\" — \"Qaytarib ayting?\""
+ },
+ {
+  "id": 1493,
+  "word_en": "pharaoh",
+  "field": "definition",
+  "old": "The word pharaoh is used in common English.",
+  "new": "A pharaoh was a king in ancient Egypt."
+ },
+ {
+  "id": 1493,
+  "word_en": "pharaoh",
+  "field": "example",
+  "old": "I learned the word pharaoh today.",
+  "new": "The pharaohs ruled Egypt for thousands of years."
+ },
+ {
+  "id": 1493,
+  "word_en": "pharaoh",
+  "field": "word_uz",
+  "old": "-* To eat a nut, first you have to crack its shell.",
+  "new": "fir'avn"
+ },
+ {
+  "id": 1494,
+  "word_en": "ripe",
+  "field": "definition",
+  "old": "The word ripe is used in common English.",
+  "new": "When fruit is ripe, it is ready to be eaten."
+ },
+ {
+  "id": 1494,
+  "word_en": "ripe",
+  "field": "example",
+  "old": "I learned the word ripe today.",
+  "new": "The bananas were yellow and ripe."
+ },
+ {
+  "id": 1494,
+  "word_en": "ripe",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 1494,
+  "word_en": "ripe",
+  "field": "word_uz",
+  "old": "pardon [pardn] v.",
+  "new": "pishgan, yetilgan"
+ },
+ {
+  "id": 1495,
+  "word_en": "roast",
+  "field": "definition",
+  "old": "The word roast is used in common English.",
+  "new": "To roast something is to cook it in an oven or over a fire."
+ },
+ {
+  "id": 1495,
+  "word_en": "roast",
+  "field": "example",
+  "old": "I learned the word roast today.",
+  "new": "We roasted a chicken for dinner."
+ },
+ {
+  "id": 1495,
+  "word_en": "roast",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1495,
+  "word_en": "roast",
+  "field": "word_uz",
+  "old": "To pardon is a way to ask someone to repeat what was said before.",
+  "new": "qovurmoq"
+ },
+ {
+  "id": 1496,
+  "word_en": "routine",
+  "field": "definition",
+  "old": "The word routine is used in common English.",
+  "new": "A routine is the usual way or order in which you do things."
+ },
+ {
+  "id": 1496,
+  "word_en": "routine",
+  "field": "example",
+  "old": "I learned the word routine today.",
+  "new": "Brushing my teeth is part of my morning routine."
+ },
+ {
+  "id": 1496,
+  "word_en": "routine",
+  "field": "word_uz",
+  "old": "— Pardon me teacher, but could you repeat what you just said?",
+  "new": "kundalik tartib"
+ },
+ {
+  "id": 1497,
+  "word_en": "scheme",
+  "field": "definition",
+  "old": "The word scheme is used in common English.",
+  "new": "A scheme is a plan for doing something, often a secret one."
+ },
+ {
+  "id": 1497,
+  "word_en": "scheme",
+  "field": "example",
+  "old": "I learned the word scheme today.",
+  "new": "The boys made a scheme to surprise their mother."
+ },
+ {
+  "id": 1497,
+  "word_en": "scheme",
+  "field": "word_uz",
+  "old": "pharaoh [ftarou] n.",
+  "new": "reja, sxema"
+ },
+ {
+  "id": 1498,
+  "word_en": "slim",
+  "field": "definition",
+  "old": "The word slim is used in common English.",
+  "new": "If someone is slim, they are thin in an attractive way."
+ },
+ {
+  "id": 1498,
+  "word_en": "slim",
+  "field": "example",
+  "old": "I learned the word slim today.",
+  "new": "The dancer was tall and slim."
+ },
+ {
+  "id": 1498,
+  "word_en": "slim",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 1498,
+  "word_en": "slim",
+  "field": "word_uz",
+  "old": "A pharaoh was a king in ancient Egypt.",
+  "new": "ozg'in, xipcha"
+ },
+ {
+  "id": 1499,
+  "word_en": "stove",
+  "field": "definition",
+  "old": "The word stove is used in common English.",
+  "new": "A stove is a piece of equipment used for cooking or heating."
+ },
+ {
+  "id": 1499,
+  "word_en": "stove",
+  "field": "example",
+  "old": "I learned the word stove today.",
+  "new": "The soup is cooking on the stove."
+ },
+ {
+  "id": 1499,
+  "word_en": "stove",
+  "field": "word_uz",
+  "old": "— The pharaohs ruled Egypt for thousands of years.",
+  "new": "plita, pech"
+ },
+ {
+  "id": 1500,
+  "word_en": "theft",
+  "field": "definition",
+  "old": "The word theft is used in common English.",
+  "new": "Theft is the act of stealing something."
+ },
+ {
+  "id": 1500,
+  "word_en": "theft",
+  "field": "example",
+  "old": "I learned the word theft today.",
+  "new": "The police are looking into the theft of the car."
+ },
+ {
+  "id": 1500,
+  "word_en": "theft",
+  "field": "word_uz",
+  "old": "ripe [raip] adj.",
+  "new": "o'g'irlik"
+ },
+ {
+  "id": 1501,
+  "word_en": "adolescent",
+  "field": "definition",
+  "old": "I",
+  "new": "An adolescent is a young person or a teenager."
+ },
+ {
+  "id": 1501,
+  "word_en": "adolescent",
+  "field": "example",
+  "old": "An adolescent is a young person or a teenager.",
+  "new": "Many adolescents like to spend time with their friends."
+ },
+ {
+  "id": 1502,
+  "word_en": "aptitude",
+  "field": "definition",
+  "old": "I",
+  "new": "Aptitude is a natural ability or skill."
+ },
+ {
+  "id": 1502,
+  "word_en": "aptitude",
+  "field": "example",
+  "old": "Aptitude is a natural ability or skill.",
+  "new": "She has an aptitude for music."
+ },
+ {
+  "id": 1502,
+  "word_en": "aptitude",
+  "field": "word_uz",
+  "old": "maqtab qo'ymoq",
+  "new": "tug'ma qobiliyat, iste'dod"
+ },
+ {
+  "id": 1503,
+  "word_en": "compliment",
+  "field": "definition",
+  "old": "I",
+  "new": "To compliment is to say a nice thing about someone or something."
+ },
+ {
+  "id": 1503,
+  "word_en": "compliment",
+  "field": "example",
+  "old": "To compliment is to say a nice thing about someone or something.",
+  "new": "He complimented her on her new dress."
+ },
+ {
+  "id": 1503,
+  "word_en": "compliment",
+  "field": "word_uz",
+  "old": "dorixona",
+  "new": "maqtamoq, maqtov aytmoq"
+ },
+ {
+  "id": 1504,
+  "word_en": "hinder",
+  "field": "definition",
+  "old": "I",
+  "new": "To hinder is to keep someone or something from doing something."
+ },
+ {
+  "id": 1504,
+  "word_en": "hinder",
+  "field": "example",
+  "old": "To hinder is to keep someone or something from doing something.",
+  "new": "The heavy rain hindered our trip."
+ },
+ {
+  "id": 1505,
+  "word_en": "journalism",
+  "field": "definition",
+  "old": "I",
+  "new": "Journalism is the work of collecting the news to put in newspapers or online."
+ },
+ {
+  "id": 1505,
+  "word_en": "journalism",
+  "field": "example",
+  "old": "Journalism is the work of collecting the news to put in newspapers oronlV.1",
+  "new": "She studied journalism and now writes for a newspaper."
+ },
+ {
+  "id": 1506,
+  "word_en": "jury",
+  "field": "definition",
+  "old": "I",
+  "new": "A jury is a group of people that listen to a trial and say if someone is guilty."
+ },
+ {
+  "id": 1506,
+  "word_en": "jury",
+  "field": "example",
+  "old": "A jury is a group of people that listen to a trial and say if someone is guilty. I",
+  "new": "The jury decided that the man was not guilty."
+ },
+ {
+  "id": 1507,
+  "word_en": "justice",
+  "field": "definition",
+  "old": "I",
+  "new": "Justice is fairness in the way that you treat other people."
+ },
+ {
+  "id": 1507,
+  "word_en": "justice",
+  "field": "example",
+  "old": "Justice is fairness in the way that you treat other people.",
+  "new": "The people asked for justice."
+ },
+ {
+  "id": 1508,
+  "word_en": "liberty",
+  "field": "definition",
+  "old": "I",
+  "new": "Liberty is freedom to do what you want."
+ },
+ {
+  "id": 1508,
+  "word_en": "liberty",
+  "field": "example",
+  "old": "Liberty is freedom to do what you want.",
+  "new": "The prisoners hoped for liberty."
+ },
+ {
+  "id": 1509,
+  "word_en": "literary",
+  "field": "definition",
+  "old": "I",
+  "new": "If someone or something is literary, it is involved with literature in some way."
+ },
+ {
+  "id": 1509,
+  "word_en": "literary",
+  "field": "example",
+  "old": "If someone or something is literary, it is involved with literature in somewaJ",
+  "new": "She enjoys reading literary magazines."
+ },
+ {
+  "id": 1510,
+  "word_en": "pharmacy",
+  "field": "word_uz",
+  "old": "tug'ma iqtidor",
+  "new": "dorixona"
+ },
+ {
+  "id": 1521,
+  "word_en": "affection",
+  "field": "example",
+  "old": "Amanda has a lot o f affection for her little sister Sarah.",
+  "new": "Amanda has a lot of affection for her little sister Sarah."
+ },
+ {
+  "id": 1523,
+  "word_en": "ash",
+  "field": "example",
+  "old": "The end o f his cigar was full o f ashes.",
+  "new": "The end of his cigar was full of ashes."
+ },
+ {
+  "id": 1531,
+  "word_en": "originate",
+  "field": "example",
+  "old": "The idea o f democracy originated in Ancient Greece.",
+  "new": "The idea of democracy originated in Ancient Greece."
+ },
+ {
+  "id": 1532,
+  "word_en": "remainder",
+  "field": "example",
+  "old": "He took a bite o f the apple, then gave me the remainder o f it.",
+  "new": "He took a bite of the apple, then gave me the remainder of it."
+ },
+ {
+  "id": 1544,
+  "word_en": "cliff",
+  "field": "example",
+  "old": "The wolf stood at the c liff and howled.",
+  "new": "The wolf stood at the cliff and howled."
+ },
+ {
+  "id": 1546,
+  "word_en": "independence",
+  "field": "example",
+  "old": "After leaving home, Sophia had a great feeling o f independence.",
+  "new": "After leaving home, Sophia had a great feeling of independence."
+ },
+ {
+  "id": 1550,
+  "word_en": "rebel",
+  "field": "example",
+  "old": "The rebel had enough o f the government’s unfair polices.",
+  "new": "The rebel had enough of the government’s unfair polices."
+ },
+ {
+  "id": 1555,
+  "word_en": "summit",
+  "field": "example",
+  "old": "Snow covered the summit o f the mountain even during the summer.",
+  "new": "Snow covered the summit of the mountain even during the summer."
+ },
+ {
+  "id": 1556,
+  "word_en": "thunder",
+  "field": "example",
+  "old": "The sound o f the thunder startled me.",
+  "new": "The sound of the thunder startled me."
+ },
+ {
+  "id": 1558,
+  "word_en": "warrior",
+  "field": "example",
+  "old": "The samurai were some o f the most skilled warriors in the ancient world.",
+  "new": "The samurai were some of the most skilled warriors in the ancient world."
+ },
+ {
+  "id": 1565,
+  "word_en": "horror",
+  "field": "example",
+  "old": "The audience screamed in horror when the ghost appeared in the movie]",
+  "new": "The audience screamed in horror when the ghost appeared in the movie"
+ },
+ {
+  "id": 1576,
+  "word_en": "sneak",
+  "field": "example",
+  "old": "The thief snuck out o f the house without anyone noticing him.",
+  "new": "The thief snuck out of the house without anyone noticing him."
+ },
+ {
+  "id": 1582,
+  "word_en": "cub",
+  "field": "definition",
+  "old": "The word cub is used in common English.",
+  "new": "A cub is a young bear, lion or other wild animal."
+ },
+ {
+  "id": 1582,
+  "word_en": "cub",
+  "field": "example",
+  "old": "I learned the word cub today.",
+  "new": "The mother bear took care of her cub."
+ },
+ {
+  "id": 1587,
+  "word_en": "hail",
+  "field": "example",
+  "old": "The hail from the storm was the size o f g o lf balls.",
+  "new": "The hail from the storm was the size of golf balls."
+ },
+ {
+  "id": 1589,
+  "word_en": "leap",
+  "field": "example",
+  "old": "He had to leap over the gap to reach the other side o f the hill.",
+  "new": "He had to leap over the gap to reach the other side of the hill."
+ },
+ {
+  "id": 1590,
+  "word_en": "magnificent",
+  "field": "example",
+  "old": "The man gave his wife a pair o f magnificent diamond earrings.",
+  "new": "The man gave his wife a pair of magnificent diamond earrings."
+ },
+ {
+  "id": 1593,
+  "word_en": "pile",
+  "field": "example",
+  "old": "The pile o f cups was beginning to tilt.",
+  "new": "The pile of cups was beginning to tilt."
+ },
+ {
+  "id": 1597,
+  "word_en": "supreme",
+  "field": "example",
+  "old": "The supreme officer was in charge o f keeping the citizens calm.",
+  "new": "The supreme officer was in charge of keeping the citizens calm."
+ },
+ {
+  "id": 1599,
+  "word_en": "trait",
+  "field": "example",
+  "old": "One trait o f Salvador’s personality is his cheerfulness.",
+  "new": "One trait of Salvador’s personality is his cheerfulness."
+ },
+ {
+  "id": 1603,
+  "word_en": "astonished",
+  "field": "example",
+  "old": "1 was astonished when he pulled the live rabbit out o f his hat.",
+  "new": "I was astonished when he pulled the live rabbit out of his hat."
+ },
+ {
+  "id": 1612,
+  "word_en": "instinct",
+  "field": "example",
+  "old": "Cats hunt mice because o f instinct.",
+  "new": "Cats hunt mice because of instinct."
+ },
+ {
+  "id": 1616,
+  "word_en": "sacrifice",
+  "field": "example",
+  "old": "Her parents sacrificed a lot o f money in order for her to go to college.",
+  "new": "Her parents sacrificed a lot of money in order for her to go to college."
+ },
+ {
+  "id": 1620,
+  "word_en": "tune",
+  "field": "definition",
+  "old": "kavak, g'ovak",
+  "new": "A tune is a series of musical notes that make a song."
+ },
+ {
+  "id": 1620,
+  "word_en": "tune",
+  "field": "example",
+  "old": "The students played a fam iliar tune for the audience.",
+  "new": "The students played a familiar tune for the audience."
+ },
+ {
+  "id": 1638,
+  "word_en": "stripe",
+  "field": "example",
+  "old": "The flag o f the United States has red and white stripes.",
+  "new": "The flag of the United States has red and white stripes."
+ },
+ {
+  "id": 1648,
+  "word_en": "fade",
+  "field": "example",
+  "old": "The piece o f cloth I found was old and faded.",
+  "new": "The piece of cloth I found was old and faded."
+ },
+ {
+  "id": 1651,
+  "word_en": "lawn",
+  "field": "example",
+  "old": "My dad keeps the lawn in front o f our house very neat.",
+  "new": "My dad keeps the lawn in front of our house very neat."
+ },
+ {
+  "id": 1653,
+  "word_en": "outlaw",
+  "field": "example",
+  "old": "The police passed out posters o f the outlaw to all the people.",
+  "new": "The police passed out posters of the outlaw to all the people."
+ },
+ {
+  "id": 1654,
+  "word_en": "prospect",
+  "field": "example",
+  "old": "He wakes up every morning with the prospect o f having a good day.",
+  "new": "He wakes up every morning with the prospect of having a good day."
+ },
+ {
+  "id": 1663,
+  "word_en": "bundle",
+  "field": "example",
+  "old": "I was shocked when he showed me a bundle o f money.",
+  "new": "I was shocked when he showed me a bundle of money."
+ },
+ {
+  "id": 1665,
+  "word_en": "flee",
+  "field": "example",
+  "old": "The crowd o f men tried to flee from the danger.",
+  "new": "The crowd of men tried to flee from the danger."
+ },
+ {
+  "id": 1667,
+  "word_en": "greed",
+  "field": "example",
+  "old": "She ate all the cookies out o f her greed.",
+  "new": "She ate all the cookies out of her greed."
+ },
+ {
+  "id": 1668,
+  "word_en": "herd",
+  "field": "example",
+  "old": "The herd o f cows moved slowly across the ranch.",
+  "new": "The herd of cows moved slowly across the ranch."
+ },
+ {
+  "id": 1669,
+  "word_en": "initiate",
+  "field": "definition",
+  "old": "The word initiate is used in common English.",
+  "new": "To initiate something is to make it begin."
+ },
+ {
+  "id": 1669,
+  "word_en": "initiate",
+  "field": "example",
+  "old": "I learned the word initiate today.",
+  "new": "The teacher initiated a new reading program."
+ },
+ {
+  "id": 1669,
+  "word_en": "initiate",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1670,
+  "word_en": "lane",
+  "field": "example",
+  "old": "The lane passes directly in front o f our house.",
+  "new": "The lane passes directly in front of our house."
+ },
+ {
+  "id": 1675,
+  "word_en": "phantom",
+  "field": "example",
+  "old": "A scary phantom appeared from out o f the darkness.",
+  "new": "A scary phantom appeared from out of the darkness."
+ },
+ {
+  "id": 1683,
+  "word_en": "derive",
+  "field": "example",
+  "old": "Red’s nickname was derived from the color o f her hair.",
+  "new": "Red’s nickname was derived from the color of her hair."
+ },
+ {
+  "id": 1686,
+  "word_en": "fraction",
+  "field": "example",
+  "old": "Only a fraction o f the cake was gone.",
+  "new": "Only a fraction of the cake was gone."
+ },
+ {
+  "id": 1691,
+  "word_en": "marine",
+  "field": "example",
+  "old": "A healthy ocean is full o f marine animals.",
+  "new": "A healthy ocean is full of marine animals."
+ },
+ {
+  "id": 1698,
+  "word_en": "tremble",
+  "field": "example",
+  "old": "Harry was not used to the cold, so he trembled most o f the day.",
+  "new": "Harry was not used to the cold, so he trembled most of the day."
+ },
+ {
+  "id": 1699,
+  "word_en": "underlying",
+  "field": "example",
+  "old": "Her underlying fear o f flying reduced her traveling options.",
+  "new": "Her underlying fear of flying reduced her traveling options."
+ },
+ {
+  "id": 1701,
+  "word_en": "alter",
+  "field": "example",
+  "old": "I altered the color o f my nails to match my hair.",
+  "new": "I altered the color of my nails to match my hair."
+ },
+ {
+  "id": 1701,
+  "word_en": "alter",
+  "field": "word_uz",
+  "old": "quchoqlamoq, quchoqlashmoq",
+  "new": "o'zgartirmoq"
+ },
+ {
+  "id": 1702,
+  "word_en": "aside",
+  "field": "word_uz",
+  "old": "kanalizatsiya trubasi",
+  "new": "chekkada"
+ },
+ {
+  "id": 1703,
+  "word_en": "autumn",
+  "field": "word_uz",
+  "old": "jirkanch, qo'lansa",
+  "new": "kuz"
+ },
+ {
+  "id": 1704,
+  "word_en": "blend",
+  "field": "example",
+  "old": "My wife blended together all o f the ingredients to make a delicious stew.",
+  "new": "My wife blended together all of the ingredients to make a delicious stew."
+ },
+ {
+  "id": 1704,
+  "word_en": "blend",
+  "field": "word_uz",
+  "old": "egilmoq, bukilmoq",
+  "new": "aralashtirmoq"
+ },
+ {
+  "id": 1705,
+  "word_en": "collapse",
+  "field": "example",
+  "old": "The tree collapsed right in front o f our house.",
+  "new": "The tree collapsed right in front of our house."
+ },
+ {
+  "id": 1705,
+  "word_en": "collapse",
+  "field": "word_uz",
+  "old": "bosmoq, preslamoq",
+  "new": "qulab tushmoq"
+ },
+ {
+  "id": 1706,
+  "word_en": "crush",
+  "field": "example",
+  "old": "Selena’s new car was crushed when something fell on top o f it.",
+  "new": "Selena’s new car was crushed when something fell on top of it."
+ },
+ {
+  "id": 1706,
+  "word_en": "crush",
+  "field": "word_uz",
+  "old": "qulab tushmoq",
+  "new": "bosmoq, preslamoq"
+ },
+ {
+  "id": 1707,
+  "word_en": "curve",
+  "field": "word_uz",
+  "old": "aralashtirmoq",
+  "new": "egilmoq, bukilmoq"
+ },
+ {
+  "id": 1708,
+  "word_en": "disgusting",
+  "field": "word_uz",
+  "old": "kuz",
+  "new": "jirkanch, qo'lansa"
+ },
+ {
+  "id": 1709,
+  "word_en": "drain",
+  "field": "word_uz",
+  "old": "chekkada",
+  "new": "kanalizatsiya trubasi"
+ },
+ {
+  "id": 1710,
+  "word_en": "embrace",
+  "field": "word_uz",
+  "old": "o'zgartirmoq",
+  "new": "quchoqlamoq, quchoqlashmoq"
+ },
+ {
+  "id": 1711,
+  "word_en": "envy",
+  "field": "word_uz",
+  "old": "sim",
+  "new": "hasad qilmoq, ko'ra olmaslik"
+ },
+ {
+  "id": 1712,
+  "word_en": "fireworks",
+  "field": "example",
+  "old": "The display o f fireworks was so beautiful.",
+  "new": "The display of fireworks was so beautiful."
+ },
+ {
+  "id": 1712,
+  "word_en": "fireworks",
+  "field": "word_uz",
+  "old": "artmoq",
+  "new": "mushakbozlik"
+ },
+ {
+  "id": 1713,
+  "word_en": "flour",
+  "field": "word_uz",
+  "old": "kvitantsiya, tasdiq hujjati",
+  "new": "un"
+ },
+ {
+  "id": 1714,
+  "word_en": "fuse",
+  "field": "mnemonic",
+  "old": "\"Fuse\" — \"fyuz\". Tok oshib, peredoxranitel kuydi va chiroqlar o'chdi.",
+  "new": "\"Fuse\" — \"fyuz\". Mushakning piligiga o't qo'yishdi va u vishillab yonib ketdi."
+ },
+ {
+  "id": 1714,
+  "word_en": "fuse",
+  "field": "word_uz",
+  "old": "kley, yelim",
+  "new": "pilik"
+ },
+ {
+  "id": 1715,
+  "word_en": "ginger",
+  "field": "word_uz",
+  "old": "hasadgo'y",
+  "new": "zanjabil"
+ },
+ {
+  "id": 1716,
+  "word_en": "jealous",
+  "field": "word_uz",
+  "old": "zanjabil",
+  "new": "hasadgo'y"
+ },
+ {
+  "id": 1717,
+  "word_en": "paste",
+  "field": "word_uz",
+  "old": "peredoxranitel",
+  "new": "kley, yelim"
+ },
+ {
+  "id": 1718,
+  "word_en": "receipt",
+  "field": "word_uz",
+  "old": "un",
+  "new": "kvitantsiya, tasdiq hujjati"
+ },
+ {
+  "id": 1719,
+  "word_en": "wipe",
+  "field": "word_uz",
+  "old": "mushakbozlik",
+  "new": "artmoq"
+ },
+ {
+  "id": 1720,
+  "word_en": "wire",
+  "field": "word_uz",
+  "old": "hasad qilmoq, ko'ra olmaslik",
+  "new": "sim"
+ },
+ {
+  "id": 1721,
+  "word_en": "acknowledge",
+  "field": "word_uz",
+  "old": "marjon",
+  "new": "tan olmoq"
+ },
+ {
+  "id": 1722,
+  "word_en": "ambassador",
+  "field": "example",
+  "old": "The ambassador from Korea was in charge ofthe conference.",
+  "new": "The ambassador from Korea was in charge of the conference."
+ },
+ {
+  "id": 1722,
+  "word_en": "ambassador",
+  "field": "word_uz",
+  "old": "shu paytda",
+  "new": "elchi"
+ },
+ {
+  "id": 1723,
+  "word_en": "blonde",
+  "field": "word_uz",
+  "old": "haqorat qilmoq",
+  "new": "mallasoch ayol"
+ },
+ {
+  "id": 1724,
+  "word_en": "conquer",
+  "field": "word_uz",
+  "old": "ma'daniy meros",
+  "new": "zabt etmoq, egallab olmoq"
+ },
+ {
+  "id": 1725,
+  "word_en": "drag",
+  "field": "word_uz",
+  "old": "bo'rttirmoq",
+  "new": "sudramoq"
+ },
+ {
+  "id": 1726,
+  "word_en": "exaggerate",
+  "field": "example",
+  "old": "Jimmy wasn’t exaggerating about the seriousness o f his injury.",
+  "new": "Jimmy wasn’t exaggerating about the seriousness of his injury."
+ },
+ {
+  "id": 1726,
+  "word_en": "exaggerate",
+  "field": "word_uz",
+  "old": "sudramoq",
+  "new": "bo'rttirmoq"
+ },
+ {
+  "id": 1727,
+  "word_en": "heritage",
+  "field": "definition",
+  "old": "Heritage is the collection of features of a society, such as language and religi",
+  "new": "Heritage is the collection of features of a society, such as language and religion."
+ },
+ {
+  "id": 1727,
+  "word_en": "heritage",
+  "field": "example",
+  "old": "Teepees are part ofthe heritage ofthe American Indians ofthe plains.",
+  "new": "Teepees are part of the heritage of the American Indians of the plains."
+ },
+ {
+  "id": 1727,
+  "word_en": "heritage",
+  "field": "word_uz",
+  "old": "zabt etmoq, egallab olmoq",
+  "new": "ma'daniy meros"
+ },
+ {
+  "id": 1728,
+  "word_en": "insult",
+  "field": "word_uz",
+  "old": "mallasoch ayol",
+  "new": "haqorat qilmoq"
+ },
+ {
+  "id": 1729,
+  "word_en": "meanwhile",
+  "field": "example",
+  "old": "He wants to be a doctor in the future, but meanwhile, he works a regularjol",
+  "new": "He wants to be a doctor in the future, but meanwhile, he works a regular job."
+ },
+ {
+  "id": 1729,
+  "word_en": "meanwhile",
+  "field": "word_uz",
+  "old": "elchi",
+  "new": "shu paytda"
+ },
+ {
+  "id": 1730,
+  "word_en": "necklace",
+  "field": "word_uz",
+  "old": "tan olmoq",
+  "new": "marjon"
+ },
+ {
+  "id": 1731,
+  "word_en": "noble",
+  "field": "word_uz",
+  "old": "vaza",
+  "new": "zodagon, oqsuyak"
+ },
+ {
+  "id": 1732,
+  "word_en": "precious",
+  "field": "word_uz",
+  "old": "metal idish",
+  "new": "qadrli, ardoqli"
+ },
+ {
+  "id": 1733,
+  "word_en": "prejudice",
+  "field": "word_uz",
+  "old": "ishonmaydigan, gumonsiraydigan",
+  "new": "noto'g'ri fikr"
+ },
+ {
+  "id": 1734,
+  "word_en": "rumor",
+  "field": "word_uz",
+  "old": "uyum, g'aram",
+  "new": "mish-mish"
+ },
+ {
+  "id": 1735,
+  "word_en": "sin",
+  "field": "word_uz",
+  "old": "manzara",
+  "new": "gunoh"
+ },
+ {
+  "id": 1736,
+  "word_en": "spectacle",
+  "field": "word_uz",
+  "old": "gunoh",
+  "new": "manzara"
+ },
+ {
+  "id": 1737,
+  "word_en": "stack",
+  "field": "example",
+  "old": "There was a stack o f paperwork on his desk to complete.",
+  "new": "There was a stack of paperwork on his desk to complete."
+ },
+ {
+  "id": 1737,
+  "word_en": "stack",
+  "field": "word_uz",
+  "old": "mish-mish",
+  "new": "uyum, g'aram"
+ },
+ {
+  "id": 1738,
+  "word_en": "suspicious",
+  "field": "example",
+  "old": "Dad was suspicious ofthe caller on the line.",
+  "new": "Dad was suspicious of the caller on the line."
+ },
+ {
+  "id": 1738,
+  "word_en": "suspicious",
+  "field": "word_uz",
+  "old": "noto'g'ri fikr",
+  "new": "ishonmaydigan, gumonsiraydigan"
+ },
+ {
+  "id": 1739,
+  "word_en": "tin",
+  "field": "word_uz",
+  "old": "qadrli, ardoqli",
+  "new": "metal idish"
+ },
+ {
+  "id": 1740,
+  "word_en": "vase",
+  "field": "word_uz",
+  "old": "zodagon, oqsuyak",
+  "new": "vaza"
+ },
+ {
+  "id": 1741,
+  "word_en": "ache",
+  "field": "definition",
+  "old": "The word ache is used in common English.",
+  "new": "If something aches, it hurts."
+ },
+ {
+  "id": 1741,
+  "word_en": "ache",
+  "field": "example",
+  "old": "I learned the word ache today.",
+  "new": "Mindy's head ached because she bumped it against the wall."
+ },
+ {
+  "id": 1741,
+  "word_en": "ache",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1741,
+  "word_en": "ache",
+  "field": "word_uz",
+  "old": "ache [eik] v.",
+  "new": "og'rimoq"
+ },
+ {
+  "id": 1742,
+  "word_en": "arctic",
+  "field": "definition",
+  "old": "The word arctic is used in common English.",
+  "new": "If something is arctic, it is from far north near the North Pole."
+ },
+ {
+  "id": 1742,
+  "word_en": "arctic",
+  "field": "example",
+  "old": "I learned the word arctic today.",
+  "new": "It is cold when the arctic winds blow."
+ },
+ {
+  "id": 1742,
+  "word_en": "arctic",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 1742,
+  "word_en": "arctic",
+  "field": "word_uz",
+  "old": "If something aches, it hurts.",
+  "new": "qutbiy, Arktikaga oid"
+ },
+ {
+  "id": 1743,
+  "word_en": "canal",
+  "field": "definition",
+  "old": "The word canal is used in common English.",
+  "new": "A canal is a path for water to travel through."
+ },
+ {
+  "id": 1743,
+  "word_en": "canal",
+  "field": "example",
+  "old": "I learned the word canal today.",
+  "new": "The city of Venice, Italy, has many canals."
+ },
+ {
+  "id": 1743,
+  "word_en": "canal",
+  "field": "word_uz",
+  "old": "— M indy’s head ached because she bumped it against the wall.",
+  "new": "kanal"
+ },
+ {
+  "id": 1744,
+  "word_en": "chemist",
+  "field": "definition",
+  "old": "The word chemist is used in common English.",
+  "new": "A chemist is a scientist who studies chemistry."
+ },
+ {
+  "id": 1744,
+  "word_en": "chemist",
+  "field": "example",
+  "old": "I learned the word chemist today.",
+  "new": "The chemist mixed two liquids in a glass tube."
+ },
+ {
+  "id": 1744,
+  "word_en": "chemist",
+  "field": "word_uz",
+  "old": "a r c tic  [axktik] adj.",
+  "new": "kimyogar"
+ },
+ {
+  "id": 1745,
+  "word_en": "chill",
+  "field": "definition",
+  "old": "The word chill is used in common English.",
+  "new": "To chill something is to make it cold."
+ },
+ {
+  "id": 1745,
+  "word_en": "chill",
+  "field": "example",
+  "old": "I learned the word chill today.",
+  "new": "We chilled the drinks with ice."
+ },
+ {
+  "id": 1745,
+  "word_en": "chill",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1745,
+  "word_en": "chill",
+  "field": "word_uz",
+  "old": "If something is arctic, it is from far north near the North Pole.",
+  "new": "sovitmoq"
+ },
+ {
+  "id": 1746,
+  "word_en": "congress",
+  "field": "definition",
+  "old": "The word congress is used in common English.",
+  "new": "A congress is a group of people who make the laws of a country."
+ },
+ {
+  "id": 1746,
+  "word_en": "congress",
+  "field": "example",
+  "old": "I learned the word congress today.",
+  "new": "The congress voted on the new law."
+ },
+ {
+  "id": 1746,
+  "word_en": "congress",
+  "field": "word_uz",
+  "old": "-* It is cold when the arctic winds blow.",
+  "new": "kongress, qurultoy"
+ },
+ {
+  "id": 1747,
+  "word_en": "dairy",
+  "field": "definition",
+  "old": "The word dairy is used in common English.",
+  "new": "Dairy is food made from milk, such as cheese and butter."
+ },
+ {
+  "id": 1747,
+  "word_en": "dairy",
+  "field": "example",
+  "old": "I learned the word dairy today.",
+  "new": "Milk, cheese and yogurt are dairy products."
+ },
+ {
+  "id": 1747,
+  "word_en": "dairy",
+  "field": "word_uz",
+  "old": "Canal [kan&l] n.",
+  "new": "sut mahsulotlari"
+ },
+ {
+  "id": 1748,
+  "word_en": "descend",
+  "field": "definition",
+  "old": "The word descend is used in common English.",
+  "new": "To descend means to go down."
+ },
+ {
+  "id": 1748,
+  "word_en": "descend",
+  "field": "example",
+  "old": "I learned the word descend today.",
+  "new": "The plane began to descend toward the airport."
+ },
+ {
+  "id": 1748,
+  "word_en": "descend",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1748,
+  "word_en": "descend",
+  "field": "word_uz",
+  "old": "A canal is a path for water to travel through.",
+  "new": "pastga tushmoq"
+ },
+ {
+  "id": 1749,
+  "word_en": "grocer",
+  "field": "definition",
+  "old": "The word grocer is used in common English.",
+  "new": "A grocer is a person who sells food and things for the home."
+ },
+ {
+  "id": 1749,
+  "word_en": "grocer",
+  "field": "example",
+  "old": "I learned the word grocer today.",
+  "new": "The grocer gave me fresh apples."
+ },
+ {
+  "id": 1749,
+  "word_en": "grocer",
+  "field": "word_uz",
+  "old": "-+ The city o f Venice, Italy, has many canals.",
+  "new": "oziq-ovqat sotuvchisi"
+ },
+ {
+  "id": 1750,
+  "word_en": "hesitate",
+  "field": "definition",
+  "old": "The word hesitate is used in common English.",
+  "new": "To hesitate is to stop for a moment because you are not sure."
+ },
+ {
+  "id": 1750,
+  "word_en": "hesitate",
+  "field": "example",
+  "old": "I learned the word hesitate today.",
+  "new": "She hesitated before jumping into the cold water."
+ },
+ {
+  "id": 1750,
+  "word_en": "hesitate",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 1750,
+  "word_en": "hesitate",
+  "field": "word_uz",
+  "old": "chemist [kemist] n.",
+  "new": "ikkilanmoq, ikkilanib qolmoq"
+ },
+ {
+  "id": 1751,
+  "word_en": "institution",
+  "field": "word_uz",
+  "old": "fojia",
+  "new": "tashkilot, muassasa"
+ },
+ {
+  "id": 1752,
+  "word_en": "jog",
+  "field": "word_uz",
+  "old": "suv sathi",
+  "new": "yengil yugurmoq"
+ },
+ {
+  "id": 1753,
+  "word_en": "merchant",
+  "field": "word_uz",
+  "old": "shaharga tutashgan posyolka",
+  "new": "savdogar"
+ },
+ {
+  "id": 1754,
+  "word_en": "poke",
+  "field": "word_uz",
+  "old": "qaysar, o'jar",
+  "new": "itarmoq"
+ },
+ {
+  "id": 1755,
+  "word_en": "postpone",
+  "field": "word_uz",
+  "old": "sochilmoq",
+  "new": "keyinga qoldirmoq, kechiktirmoq"
+ },
+ {
+  "id": 1756,
+  "word_en": "splash",
+  "field": "word_uz",
+  "old": "keyinga qoldirmoq, kechiktirmoq",
+  "new": "sochilmoq"
+ },
+ {
+  "id": 1757,
+  "word_en": "stubborn",
+  "field": "example",
+  "old": "Both o f my parents are stubborn. They never give in to each other.",
+  "new": "Both of my parents are stubborn. They never give in to each other."
+ },
+ {
+  "id": 1757,
+  "word_en": "stubborn",
+  "field": "word_uz",
+  "old": "itarmoq",
+  "new": "qaysar, o'jar"
+ },
+ {
+  "id": 1758,
+  "word_en": "suburb",
+  "field": "example",
+  "old": "I grew up in the suburbs only a few minutes outside ofthe city.",
+  "new": "I grew up in the suburbs only a few minutes outside of the city."
+ },
+ {
+  "id": 1758,
+  "word_en": "suburb",
+  "field": "word_uz",
+  "old": "savdogar",
+  "new": "shaharga tutashgan posyolka"
+ },
+ {
+  "id": 1759,
+  "word_en": "tide",
+  "field": "definition",
+  "old": "The tide is the level ofthe water in the sea.",
+  "new": "The tide is the level of the water in the sea."
+ },
+ {
+  "id": 1759,
+  "word_en": "tide",
+  "field": "word_uz",
+  "old": "yengil yugurmoq",
+  "new": "suv sathi"
+ },
+ {
+  "id": 1760,
+  "word_en": "tragedy",
+  "field": "word_uz",
+  "old": "tashkilot, muassasa",
+  "new": "fojia"
+ },
+ {
+  "id": 1761,
+  "word_en": "bomb",
+  "field": "word_uz",
+  "old": "nazar tashlamoq",
+  "new": "bomba"
+ },
+ {
+  "id": 1762,
+  "word_en": "certificate",
+  "field": "word_uz",
+  "old": "tikilib qaramoq",
+  "new": "sertifikat, guvohnoma"
+ },
+ {
+  "id": 1763,
+  "word_en": "circumstance",
+  "field": "word_uz",
+  "old": "xo'mraymoq, qovog'ini solmoq",
+  "new": "sharoit, vaziyat"
+ },
+ {
+  "id": 1764,
+  "word_en": "coffin",
+  "field": "example",
+  "old": "When a person passes away, they are usually buried inside o f a coffin.",
+  "new": "When a person passes away, they are usually buried inside of a coffin."
+ },
+ {
+  "id": 1764,
+  "word_en": "coffin",
+  "field": "word_uz",
+  "old": "vayron qilmoq, xarob qilmoq",
+  "new": "tobut"
+ },
+ {
+  "id": 1765,
+  "word_en": "cope",
+  "field": "word_uz",
+  "old": "tanqid",
+  "new": "yengmoq"
+ },
+ {
+  "id": 1766,
+  "word_en": "criticism",
+  "field": "example",
+  "old": "She had a lot o f criticism about their new plan.",
+  "new": "She had a lot of criticism about their new plan."
+ },
+ {
+  "id": 1766,
+  "word_en": "criticism",
+  "field": "word_uz",
+  "old": "yengmoq",
+  "new": "tanqid"
+ },
+ {
+  "id": 1767,
+  "word_en": "devastate",
+  "field": "word_uz",
+  "old": "tobut",
+  "new": "vayron qilmoq, xarob qilmoq"
+ },
+ {
+  "id": 1768,
+  "word_en": "frown",
+  "field": "word_uz",
+  "old": "sharoit, vaziyat",
+  "new": "xo'mraymoq, qovog'ini solmoq"
+ },
+ {
+  "id": 1769,
+  "word_en": "gaze",
+  "field": "word_uz",
+  "old": "sertifikat, guvohnoma",
+  "new": "tikilib qaramoq"
+ },
+ {
+  "id": 1770,
+  "word_en": "glance",
+  "field": "word_uz",
+  "old": "bomba",
+  "new": "nazar tashlamoq"
+ },
+ {
+  "id": 1771,
+  "word_en": "grief",
+  "field": "word_uz",
+  "old": "andoza olmoq",
+  "new": "qayg'u"
+ },
+ {
+  "id": 1772,
+  "word_en": "groom",
+  "field": "word_uz",
+  "old": "suv osti kemasi",
+  "new": "kuyov"
+ },
+ {
+  "id": 1773,
+  "word_en": "license",
+  "field": "word_uz",
+  "old": "souvenir, esdalik sovg'a",
+  "new": "litsenziya, guvohnoma"
+ },
+ {
+  "id": 1774,
+  "word_en": "microscope",
+  "field": "word_uz",
+  "old": "aylantirmoq, aylanmoq",
+  "new": "mikroskop"
+ },
+ {
+  "id": 1775,
+  "word_en": "nuclear",
+  "field": "word_uz",
+  "old": "suratini chizmoq",
+  "new": "yadroviy"
+ },
+ {
+  "id": 1776,
+  "word_en": "portray",
+  "field": "word_uz",
+  "old": "yadroviy",
+  "new": "suratini chizmoq"
+ },
+ {
+  "id": 1777,
+  "word_en": "rotate",
+  "field": "word_uz",
+  "old": "mikroskop",
+  "new": "aylantirmoq, aylanmoq"
+ },
+ {
+  "id": 1778,
+  "word_en": "souvenir",
+  "field": "definition",
+  "old": "A souveniris somethingyou buy to remind you ofa place or event.",
+  "new": "A souvenir is something you buy to remind you of a place or event."
+ },
+ {
+  "id": 1778,
+  "word_en": "souvenir",
+  "field": "word_uz",
+  "old": "litsenziya, guvohnoma",
+  "new": "souvenir, esdalik sovg'a"
+ },
+ {
+  "id": 1779,
+  "word_en": "submarine",
+  "field": "word_uz",
+  "old": "kuyov",
+  "new": "suv osti kemasi"
+ },
+ {
+  "id": 1780,
+  "word_en": "trace",
+  "field": "word_uz",
+  "old": "qayg'u",
+  "new": "andoza olmoq"
+ },
+ {
+  "id": 1784,
+  "word_en": "caterpillar",
+  "field": "example",
+  "old": "After eating a lot o f leaves, caterpillars change into butterflies.",
+  "new": "After eating a lot of leaves, caterpillars change into butterflies."
+ },
+ {
+  "id": 1785,
+  "word_en": "cupboard",
+  "field": "example",
+  "old": "We put all o f our dishes and food in the cupboards.",
+  "new": "We put all of our dishes and food in the cupboards."
+ },
+ {
+  "id": 1795,
+  "word_en": "spine",
+  "field": "definition",
+  "old": "The spine is the bone that runs up and down the middle ofthe back.",
+  "new": "The spine is the bone that runs up and down the middle of the back."
+ },
+ {
+  "id": 1796,
+  "word_en": "stain",
+  "field": "example",
+  "old": "He had a red stain on the collar o f his shirt.",
+  "new": "He had a red stain on the collar of his shirt."
+ },
+ {
+  "id": 1797,
+  "word_en": "strip",
+  "field": "example",
+  "old": "He had long strips of film that held images o f his trip abroad.",
+  "new": "He had long strips of film that held images of his trip abroad."
+ },
+ {
+  "id": 1799,
+  "word_en": "swing",
+  "field": "example",
+  "old": "He can swing a g o lf club very powerfully.",
+  "new": "He can swing a golf club very powerfully."
+ },
+ {
+  "id": 1800,
+  "word_en": "utilize",
+  "field": "example",
+  "old": "They utilized a pair o f scissors to cut the ribbon.",
+  "new": "They utilized a pair of scissors to cut the ribbon."
+ },
+ {
+  "id": 1859,
+  "word_en": "thorough",
+  "field": "definition",
+  "old": "If something or someone is thorough, then they are complete in everyway.",
+  "new": "If something or someone is thorough, then they are complete in every way."
+ },
+ {
+  "id": 1901,
+  "word_en": "absolute",
+  "field": "example",
+  "old": "* My presentation was an absolute disaster! It was terrible!",
+  "new": "My presentation was an absolute disaster! It was terrible!"
+ },
+ {
+  "id": 1933,
+  "word_en": "offence",
+  "field": "definition",
+  "old": "The word offence is used in common English.",
+  "new": "An offence is an act that breaks a law or a rule."
+ },
+ {
+  "id": 1933,
+  "word_en": "offence",
+  "field": "example",
+  "old": "I learned the word offence today.",
+  "new": "Driving too fast is an offence."
+ },
+ {
+  "id": 1960,
+  "word_en": "whatsoever",
+  "field": "word_uz",
+  "old": "deyarli",
+  "new": "umuman, hech qanday (inkorni kuchaytiradi)"
+ },
+ {
+  "id": 2037,
+  "word_en": "succession",
+  "field": "definition",
+  "old": "A succession is a number of things that follow one afterthe other.",
+  "new": "A succession is a number of things that follow one after the other."
+ },
+ {
+  "id": 2059,
+  "word_en": "workout",
+  "field": "definition",
+  "old": "The word workout is used in common English.",
+  "new": "A workout is a period of physical exercise."
+ },
+ {
+  "id": 2059,
+  "word_en": "workout",
+  "field": "example",
+  "old": "I learned the word workout today.",
+  "new": "I do a short workout every morning."
+ },
+ {
+  "id": 2063,
+  "word_en": "dough",
+  "field": "definition",
+  "old": "The word dough is used in common English.",
+  "new": "Dough is a thick mix of flour and water used to make bread."
+ },
+ {
+  "id": 2063,
+  "word_en": "dough",
+  "field": "example",
+  "old": "I learned the word dough today.",
+  "new": "She pressed the dough into a round shape."
+ },
+ {
+  "id": 2165,
+  "word_en": "breakdown",
+  "field": "example",
+  "old": "Her car had a breakdown, and she wasn’t sure howto fix it.",
+  "new": "Her car had a breakdown, and she wasn't sure how to fix it."
+ },
+ {
+  "id": 2171,
+  "word_en": "idle",
+  "field": "definition",
+  "old": "The word idle is used in common English.",
+  "new": "If someone is idle, they are not working or doing anything."
+ },
+ {
+  "id": 2171,
+  "word_en": "idle",
+  "field": "example",
+  "old": "I learned the word idle today.",
+  "new": "The workers were idle because the machine was broken."
+ },
+ {
+  "id": 2171,
+  "word_en": "idle",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 2214,
+  "word_en": "religion",
+  "field": "definition",
+  "old": "The word religion is used in common English.",
+  "new": "A religion is a set of beliefs about God or gods."
+ },
+ {
+  "id": 2214,
+  "word_en": "religion",
+  "field": "example",
+  "old": "I learned the word religion today.",
+  "new": "People of many religions live in this city."
+ },
+ {
+  "id": 2241,
+  "word_en": "accurate",
+  "field": "definition",
+  "old": "The word accurate is used in common English.",
+  "new": "If something is accurate, it is correct and exact."
+ },
+ {
+  "id": 2241,
+  "word_en": "accurate",
+  "field": "example",
+  "old": "I learned the word accurate today.",
+  "new": "The clock is very accurate."
+ },
+ {
+  "id": 2241,
+  "word_en": "accurate",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 2242,
+  "word_en": "analyze",
+  "field": "definition",
+  "old": "The word analyze is used in common English.",
+  "new": "To analyze something is to study it carefully."
+ },
+ {
+  "id": 2242,
+  "word_en": "analyze",
+  "field": "example",
+  "old": "I learned the word analyze today.",
+  "new": "The scientist analyzed the water from the river."
+ },
+ {
+  "id": 2242,
+  "word_en": "analyze",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 2243,
+  "word_en": "asteroid",
+  "field": "definition",
+  "old": "The word asteroid is used in common English.",
+  "new": "An asteroid is a large rock that moves around the sun."
+ },
+ {
+  "id": 2243,
+  "word_en": "asteroid",
+  "field": "example",
+  "old": "I learned the word asteroid today.",
+  "new": "Some scientists believe an asteroid killed the dinosaurs."
+ },
+ {
+  "id": 2244,
+  "word_en": "controversy",
+  "field": "definition",
+  "old": "The word controversy is used in common English.",
+  "new": "A controversy is a public argument about something many people disagree on."
+ },
+ {
+  "id": 2244,
+  "word_en": "controversy",
+  "field": "example",
+  "old": "I learned the word controversy today.",
+  "new": "The new law caused a lot of controversy."
+ },
+ {
+  "id": 2245,
+  "word_en": "evolve",
+  "field": "definition",
+  "old": "The word evolve is used in common English.",
+  "new": "To evolve is to change slowly over a long time."
+ },
+ {
+  "id": 2245,
+  "word_en": "evolve",
+  "field": "example",
+  "old": "I learned the word evolve today.",
+  "new": "Birds may have evolved from dinosaurs."
+ },
+ {
+  "id": 2245,
+  "word_en": "evolve",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "verb"
+ },
+ {
+  "id": 2246,
+  "word_en": "factor",
+  "field": "definition",
+  "old": "The word factor is used in common English.",
+  "new": "A factor is one of the things that causes a result."
+ },
+ {
+  "id": 2246,
+  "word_en": "factor",
+  "field": "example",
+  "old": "I learned the word factor today.",
+  "new": "Sleep is an important factor in good health."
+ },
+ {
+  "id": 2247,
+  "word_en": "genetic",
+  "field": "definition",
+  "old": "The word genetic is used in common English.",
+  "new": "If something is genetic, it is passed from parents to children through genes."
+ },
+ {
+  "id": 2247,
+  "word_en": "genetic",
+  "field": "example",
+  "old": "I learned the word genetic today.",
+  "new": "Eye color is genetic."
+ },
+ {
+  "id": 2247,
+  "word_en": "genetic",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 2248,
+  "word_en": "genome",
+  "field": "definition",
+  "old": "The word genome is used in common English.",
+  "new": "A genome is all of the genetic information of a living thing."
+ },
+ {
+  "id": 2248,
+  "word_en": "genome",
+  "field": "example",
+  "old": "I learned the word genome today.",
+  "new": "Scientists have studied the human genome."
+ },
+ {
+  "id": 2249,
+  "word_en": "identical",
+  "field": "definition",
+  "old": "The word identical is used in common English.",
+  "new": "If things are identical, they are exactly the same."
+ },
+ {
+  "id": 2249,
+  "word_en": "identical",
+  "field": "example",
+  "old": "I learned the word identical today.",
+  "new": "The twins wore identical clothes."
+ },
+ {
+  "id": 2249,
+  "word_en": "identical",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 2250,
+  "word_en": "intellectual",
+  "field": "definition",
+  "old": "The word intellectual is used in common English.",
+  "new": "An intellectual is a person who thinks and studies a lot."
+ },
+ {
+  "id": 2250,
+  "word_en": "intellectual",
+  "field": "example",
+  "old": "I learned the word intellectual today.",
+  "new": "The city was famous for its writers and intellectuals."
+ },
+ {
+  "id": 2251,
+  "word_en": "majority",
+  "field": "definition",
+  "old": "A majority of something is almost all of the people orthings in that group.",
+  "new": "A majority of something is almost all of the people or things in that group."
+ },
+ {
+  "id": 2262,
+  "word_en": "compassion",
+  "field": "definition",
+  "old": "The word compassion is used in common English.",
+  "new": "Compassion is a strong feeling of caring for people who suffer."
+ },
+ {
+  "id": 2262,
+  "word_en": "compassion",
+  "field": "example",
+  "old": "I learned the word compassion today.",
+  "new": "The nurse showed great compassion for the sick children."
+ },
+ {
+  "id": 2265,
+  "word_en": "cunning",
+  "field": "definition",
+  "old": "The word cunning is used in common English.",
+  "new": "If someone is cunning, they are clever at tricking other people."
+ },
+ {
+  "id": 2265,
+  "word_en": "cunning",
+  "field": "example",
+  "old": "I learned the word cunning today.",
+  "new": "The cunning fox tricked the crow."
+ },
+ {
+  "id": 2265,
+  "word_en": "cunning",
+  "field": "word_classes",
+  "old": "noun",
+  "new": "adjective"
+ },
+ {
+  "id": 2287,
+  "word_en": "extinct",
+  "field": "example",
+  "old": "%",
+  "new": "Dinosaurs have been extinct for millions of years."
+ },
+ {
+  "id": 2302,
+  "word_en": "barley",
+  "field": "definition",
+  "old": "The word barley is used in common English.",
+  "new": "Barley is a grain that is used for food and drinks."
+ },
+ {
+  "id": 2302,
+  "word_en": "barley",
+  "field": "example",
+  "old": "I learned the word barley today.",
+  "new": "The farmer grows wheat and barley."
+ },
+ {
+  "id": 2306,
+  "word_en": "corpse",
+  "field": "definition",
+  "old": "The word corpse is used in common English.",
+  "new": "A corpse is a dead body."
+ },
+ {
+  "id": 2306,
+  "word_en": "corpse",
+  "field": "example",
+  "old": "I learned the word corpse today.",
+  "new": "The police found a corpse in the river."
+ },
+ {
+  "id": 2403,
+  "word_en": "cache",
+  "field": "definition",
+  "old": "A cache is a hiding place forvaluable things.",
+  "new": "A cache is a hiding place for valuable things."
+ },
+ {
+  "id": 2481,
+  "word_en": "assess",
+  "field": "word_uz",
+  "old": "assess [ases] v.",
+  "new": "baholamoq"
+ },
+ {
+  "id": 2482,
+  "word_en": "astonish",
+  "field": "word_uz",
+  "old": "To assess something means to judge the structure, purpose, or quality of it.",
+  "new": "hayratda qoldirmoq"
+ },
+ {
+  "id": 2483,
+  "word_en": "commence",
+  "field": "word_uz",
+  "old": "She assessed the condition of the toy car before buying it.",
+  "new": "boshlamoq, boshlanmoq"
+ },
+ {
+  "id": 2484,
+  "word_en": "essence",
+  "field": "word_uz",
+  "old": "astonish [astamj] V.",
+  "new": "mohiyat"
+ },
+ {
+  "id": 2485,
+  "word_en": "extract",
+  "field": "word_uz",
+  "old": "To astonish someone means to greatly surprise them.",
+  "new": "sug'urib olmoq, chiqarib olmoq"
+ },
+ {
+  "id": 2486,
+  "word_en": "fabulous",
+  "field": "word_uz",
+  "old": "The amount of people that came to her party astonished her.",
+  "new": "ajoyib, a'lo"
+ },
+ {
+  "id": 2487,
+  "word_en": "haste",
+  "field": "word_uz",
+  "old": "commence [kamens] v.",
+  "new": "shoshilish"
+ },
+ {
+  "id": 2488,
+  "word_en": "impulse",
+  "field": "word_uz",
+  "old": "To commence something means to begin it.",
+  "new": "to'satdan paydo bo'lgan istak"
+ },
+ {
+  "id": 2489,
+  "word_en": "latter",
+  "field": "definition",
+  "old": "Latter describes something last in a series orthe second choice of two things.",
+  "new": "Latter describes something last in a series or the second choice of two things."
+ },
+ {
+  "id": 2489,
+  "word_en": "latter",
+  "field": "word_uz",
+  "old": "His speech commenced with a “thankyou” to all who had helped him succeed.",
+  "new": "ikkinchisi, oxirgisi"
+ },
+ {
+  "id": 2490,
+  "word_en": "molecule",
+  "field": "word_uz",
+  "old": "essence [essns] n.",
+  "new": "molekula"
+ },
+ {
+  "id": 2491,
+  "word_en": "ongoing",
+  "field": "word_uz",
+  "old": "i",
+  "new": "davom etayotgan"
+ },
+ {
+  "id": 2492,
+  "word_en": "pharmaceutical",
+  "field": "word_uz",
+  "old": "o n g o in g [dngouiQ] adj.",
+  "new": "farmatsevtik, dori-darmonga oid"
+ },
+ {
+  "id": 2493,
+  "word_en": "precise",
+  "field": "word_uz",
+  "old": "If something is ongoing, then it is still happening or still growing.",
+  "new": "aniq, puxta"
+ },
+ {
+  "id": 2494,
+  "word_en": "proximity",
+  "field": "word_uz",
+  "old": "The development of plants is ongoing because it takes time for them to mature.",
+  "new": "yaqinlik"
+ },
+ {
+  "id": 2495,
+  "word_en": "publicity",
+  "field": "word_uz",
+  "old": "pharmaceutical [fa:rmasu:tikal] adj.",
+  "new": "ommaviy e'tibor, shuhrat"
+ },
+ {
+  "id": 2496,
+  "word_en": "remedy",
+  "field": "word_uz",
+  "old": "If something is pharmaceutical, then it is related to the development of drugs.",
+  "new": "davo, chora"
+ },
+ {
+  "id": 2497,
+  "word_en": "significance",
+  "field": "word_uz",
+  "old": "Pharmaceutical companies discover new cures to illnesses all the time.",
+  "new": "ahamiyat"
+ },
+ {
+  "id": 2498,
+  "word_en": "subsequent",
+  "field": "word_uz",
+  "old": "p re c is e [prisais] adj.",
+  "new": "keyingi, undan keyin kelgan"
+ },
+ {
+  "id": 2499,
+  "word_en": "synthetic",
+  "field": "word_uz",
+  "old": "If someone is precise, then they are exact and careful about their work.",
+  "new": "sun'iy, sintetik"
+ },
+ {
+  "id": 2500,
+  "word_en": "terminal",
+  "field": "mnemonic",
+  "old": "\"Terminal\" — terminal: yo'lovchilar samolyotga chiqish uchun shu binoda kutadi.",
+  "new": "\"Terminal\" — \"TERminl\", \"terminate\" (tugatmoq) bilan o'zakdosh: hayotni tugatadigan, davosiz kasallik."
+ },
+ {
+  "id": 2500,
+  "word_en": "terminal",
+  "field": "word_uz",
+  "old": "The builder was very precise about where he placed the nails.",
+  "new": "davosiz, o'limga olib keladigan"
+ },
+ {
+  "id": 2571,
+  "word_en": "managerial",
+  "field": "word_uz",
+  "old": "managerial [maen8 d3 isrial] adj.",
+  "new": "boshqaruvga oid, rahbarlik"
+ },
+ {
+  "id": 2572,
+  "word_en": "medieval",
+  "field": "word_uz",
+  "old": "Managerial describes something related to a manager or management.",
+  "new": "o'rta asrlarga oid"
+ },
+ {
+  "id": 2573,
+  "word_en": "obsolete",
+  "field": "word_uz",
+  "old": "Nancy has a managerial position at the bank.",
+  "new": "eskirgan, iste'moldan chiqqan"
+ },
+ {
+  "id": 2574,
+  "word_en": "peninsula",
+  "field": "word_uz",
+  "old": "medieval [mi:dii:vs>l] adj.",
+  "new": "yarimorol"
+ },
+ {
+  "id": 2575,
+  "word_en": "prestige",
+  "field": "word_uz",
+  "old": "If something is medieval, it comes from the period between 650 and 1500 CE.",
+  "new": "obro', nufuz"
+ },
+ {
+  "id": 2576,
+  "word_en": "proportion",
+  "field": "word_uz",
+  "old": "We visited a castle that was built during medieval times.",
+  "new": "ulush, nisbat"
+ },
+ {
+  "id": 2577,
+  "word_en": "radical",
+  "field": "word_uz",
+  "old": "obsolete [dbsali:t] adj.",
+  "new": "tubdan yangi, keskin"
+ },
+ {
+  "id": 2578,
+  "word_en": "refute",
+  "field": "word_uz",
+  "old": "Since computers became inexpensive, typewriters have become obsolete.",
+  "new": "rad etmoq, noto'g'riligini isbotlamoq"
+ },
+ {
+  "id": 2579,
+  "word_en": "spectacular",
+  "field": "word_uz",
+  "old": "peninsula [paninsala] n.",
+  "new": "ajoyib, ko'zni qamashtiruvchi"
+ },
+ {
+  "id": 2580,
+  "word_en": "weave",
+  "field": "word_uz",
+  "old": "The state of Florida is an example of a peninsula.",
+  "new": "to'qimoq"
+ },
+ {
+  "id": 2581,
+  "word_en": "accountant",
+  "field": "word_uz",
+  "old": "accountant [akauntsnt] n.",
+  "new": "buxgalter, hisobchi"
+ },
+ {
+  "id": 2582,
+  "word_en": "capitalist",
+  "field": "word_uz",
+  "old": "An accountant is a person whose job is to keep financial accounts.",
+  "new": "kapitalist, sarmoyador"
+ },
+ {
+  "id": 2583,
+  "word_en": "contempt",
+  "field": "word_uz",
+  "old": "The accountant helped me keep track of my money.",
+  "new": "nafrat, mensimaslik"
+ },
+ {
+  "id": 2584,
+  "word_en": "dedicate",
+  "field": "word_uz",
+  "old": "capitalist Eksepitelist] n.",
+  "new": "bag'ishlamoq"
+ },
+ {
+  "id": 2585,
+  "word_en": "ditch",
+  "field": "word_uz",
+  "old": "A capitalist is a business person who invests in trade and industry for profit.",
+  "new": "ariq, zovur"
+ },
+ {
+  "id": 2586,
+  "word_en": "enterprise",
+  "field": "word_uz",
+  "old": "The capitalist invested in a factory that made wheat into cereal.",
+  "new": "korxona, firma"
+ },
+ {
+  "id": 2587,
+  "word_en": "exquisite",
+  "field": "word_uz",
+  "old": "C o n te m p t [kantempt] n.",
+  "new": "nafis, go'zal"
+ },
+ {
+  "id": 2588,
+  "word_en": "finance",
+  "field": "mnemonic",
+  "old": "\"Finance\" — finans: bank va budjet moliya sohasiga kiradi.",
+  "new": "\"Finance\" — moliya: \"finance\" fe'l sifatida \"pul bilan ta'minlamoq\". Bank yangi zavodni moliyalashtirdi."
+ },
+ {
+  "id": 2588,
+  "word_en": "finance",
+  "field": "word_uz",
+  "old": "Contempt is the feeling of having no respect for something.",
+  "new": "moliyalashtirmoq, mablag' bilan ta'minlamoq"
+ },
+ {
+  "id": 2589,
+  "word_en": "indifferent",
+  "field": "word_uz",
+  "old": "The judge had contempt for the wicked criminal.",
+  "new": "befarq"
+ },
+ {
+  "id": 2590,
+  "word_en": "irrigate",
+  "field": "word_uz",
+  "old": "dedicate [dedikeit] v.",
+  "new": "sug'ormoq"
+ },
+ {
+  "id": 2599,
+  "word_en": "spade",
+  "field": "word_uz",
+  "old": "lapotki",
+  "new": "belkurak"
+ },
+ {
+  "id": 2661,
+  "word_en": "asset",
+  "field": "word_uz",
+  "old": "a s s e t [aeset] n.",
+  "new": "qimmatli fazilat, boylik"
+ },
+ {
+  "id": 2662,
+  "word_en": "aspect",
+  "field": "word_uz",
+  "old": "An asset is a skill or quality that is useful or valuable.",
+  "new": "jihat, tomon"
+ },
+ {
+  "id": 2663,
+  "word_en": "Braille",
+  "field": "word_uz",
+  "old": "The coach realized the boy’s speed was an asset to the team.",
+  "new": "Brayl yozuvi"
+ },
+ {
+  "id": 2664,
+  "word_en": "bud",
+  "field": "word_uz",
+  "old": "aspect [aespekt] n.",
+  "new": "kurtak, g'uncha"
+ },
+ {
+  "id": 2665,
+  "word_en": "coordinate",
+  "field": "word_uz",
+  "old": "An aspect is one part or feature of something.",
+  "new": "muvofiqlashtirmoq"
+ },
+ {
+  "id": 2666,
+  "word_en": "disprove",
+  "field": "word_uz",
+  "old": "I thought about the different aspects of owning two dogs.",
+  "new": "noto'g'riligini isbotlamoq"
+ },
+ {
+  "id": 2667,
+  "word_en": "humanitarian",
+  "field": "word_uz",
+  "old": "Braille [breil] n.",
+  "new": "insonparvarlik, gumanitar"
+ },
+ {
+  "id": 2668,
+  "word_en": "hypothesis",
+  "field": "word_uz",
+  "old": "Braille is a system of raised patterns on paper that allows the blind to read.",
+  "new": "gipoteza, faraz"
+ },
+ {
+  "id": 2669,
+  "word_en": "imprint",
+  "field": "example",
+  "old": "The experience ofwarleftan imprint on his mind that troubled him.",
+  "new": "The experience of war left an imprint on his mind that troubled him."
+ },
+ {
+  "id": 2669,
+  "word_en": "imprint",
+  "field": "word_uz",
+  "old": "The boy enjoyed reading his favorite books written in Braille.",
+  "new": "iz, xotirada qolgan asorat"
+ },
+ {
+  "id": 2670,
+  "word_en": "informative",
+  "field": "word_uz",
+  "old": "bud tbA d] n .",
+  "new": "ma'lumotga boy, foydali"
+ },
+ {
+  "id": 2701,
+  "word_en": "addict",
+  "field": "word_uz",
+  "old": "addict [aedfkt] n.",
+  "new": "qaram odam, ishqiboz"
+ },
+ {
+  "id": 2702,
+  "word_en": "archeological",
+  "field": "word_uz",
+  "old": "An addict is a person who cannot stop doing or having something.",
+  "new": "arxeologik"
+ },
+ {
+  "id": 2703,
+  "word_en": "archeology",
+  "field": "word_uz",
+  "old": "She was a coffee addict. She had more than three cups each day.",
+  "new": "arxeologiya"
+ },
+ {
+  "id": 2704,
+  "word_en": "brainstorm",
+  "field": "word_uz",
+  "old": "archeological [a:rkialad3 ikal] adj.",
+  "new": "g'oyalar o'ylab topmoq, fikr hujumi qilmoq"
+ },
+ {
+  "id": 2705,
+  "word_en": "budget",
+  "field": "word_uz",
+  "old": "When something is archeological, it relates to archeology.",
+  "new": "budjet, mablag'"
+ },
+ {
+  "id": 2706,
+  "word_en": "chaotic",
+  "field": "word_uz",
+  "old": "They found archeological evidence that proved an ancient species of man.",
+  "new": "tartibsiz, betartib"
+ },
+ {
+  "id": 2707,
+  "word_en": "cite",
+  "field": "word_uz",
+  "old": "archeology [d:rkialad3 i] n.",
+  "new": "iqtibos keltirmoq, misol qilib keltirmoq"
+ },
+ {
+  "id": 2708,
+  "word_en": "correspond",
+  "field": "word_uz",
+  "old": "Archeology is the study of ancient people through their artifacts.",
+  "new": "mos kelmoq, to'g'ri kelmoq"
+ },
+ {
+  "id": 2709,
+  "word_en": "courtyard",
+  "field": "word_uz",
+  "old": "He studied archeology to learn more about ancient Egyptian culture.",
+  "new": "ichki hovli"
+ },
+ {
+  "id": 2710,
+  "word_en": "estate",
+  "field": "word_uz",
+  "old": "brainstorm [breinstdxm] v.",
+  "new": "yer-mulk"
+ },
+ {
+  "id": 2781,
+  "word_en": "aggregate",
+  "field": "word_uz",
+  "old": "N M",
+  "new": "umumiy, jami"
+ },
+ {
+  "id": 2782,
+  "word_en": "antibiotic",
+  "field": "word_uz",
+  "old": "aggregate [cfegragit] adj.",
+  "new": "antibiotik"
+ },
+ {
+  "id": 2783,
+  "word_en": "circuit",
+  "field": "word_uz",
+  "old": "When a number is aggregate, it is made up of smaller amounts added together.",
+  "new": "elektr zanjiri"
+ },
+ {
+  "id": 2784,
+  "word_en": "complement",
+  "field": "word_uz",
+  "old": "The company totaled its aggregate sales for the entire year.",
+  "new": "to'ldirmoq, yanada yaxshi ko'rsatmoq"
+ },
+ {
+  "id": 2785,
+  "word_en": "compress",
+  "field": "word_uz",
+  "old": "antibiotic [aentibaidtik] n.",
+  "new": "siqmoq, zichlamoq"
+ },
+ {
+  "id": 2786,
+  "word_en": "database",
+  "field": "word_uz",
+  "old": "An antibiotic is a medical drug used to kill bacteria and treat infections.",
+  "new": "ma'lumotlar bazasi"
+ },
+ {
+  "id": 2787,
+  "word_en": "equivalent",
+  "field": "word_uz",
+  "old": "The doctor gave me a shot of an antibiotic when I got the flu.",
+  "new": "teng miqdor, ekvivalent"
+ },
+ {
+  "id": 2788,
+  "word_en": "immune",
+  "field": "word_uz",
+  "old": "Circuit [sarkit] n.",
+  "new": "kasallik yuqmaydigan, immunitetli"
+ },
+ {
+  "id": 2789,
+  "word_en": "input",
+  "field": "word_uz",
+  "old": "A circuit is a piece of an electronic device that allows electricity to flow.",
+  "new": "kiritilgan ma'lumot"
+ },
+ {
+  "id": 2790,
+  "word_en": "intimate",
+  "field": "word_uz",
+  "old": "Be very careful not to shock yourself when fixing an electrical circuit.",
+  "new": "yaqin, qadrdon"
+ },
+ {
+  "id": 2799,
+  "word_en": "spiral",
+  "field": "example",
+  "old": "A strand ofDNA looks like two interlocking spirals.",
+  "new": "A strand of DNA looks like two interlocking spirals."
+ },
+ {
+  "id": 2821,
+  "word_en": "acid",
+  "field": "word_uz",
+  "old": "oksid",
+  "new": "kislota"
+ },
+ {
+  "id": 2892,
+  "word_en": "primate",
+  "field": "word_uz",
+  "old": "arxiepiskop",
+  "new": "primat (maymunlar va odam kiradigan turkum)"
+ },
+ {
+  "id": 3009,
+  "word_en": "hull",
+  "field": "example",
+  "old": "Afterthe wreckatsea, the ship’s hull was the last part to sink.",
+  "new": "After the wreck at sea, the ship's hull was the last part to sink."
+ },
+ {
+  "id": 3090,
+  "word_en": "negotiate",
+  "field": "example",
+  "old": "bitim tuzmoq",
+  "new": "The two companies negotiated a new deal."
+ },
+ {
+  "id": 3091,
+  "word_en": "overdose",
+  "field": "definition",
+  "old": "An overdose is an instance of taking or havingtoo much of something.",
+  "new": "An overdose is an instance of taking or having too much of something."
+ },
+ {
+  "id": 3094,
+  "word_en": "reluctance",
+  "field": "word_uz",
+  "old": "jirkanish",
+  "new": "istamaslik, ixtiyorsizlik"
+ },
+ {
+  "id": 3103,
+  "word_en": "counterpart",
+  "field": "word_uz",
+  "old": "raqib, konkurent",
+  "new": "boshqa tomondagi hamkasb, muqobil"
+ },
+ {
+  "id": 3183,
+  "word_en": "apparatus",
+  "field": "definition",
+  "old": "^",
+  "new": "An apparatus is a device used for a particular purpose."
+ },
+ {
+  "id": 3183,
+  "word_en": "apparatus",
+  "field": "example",
+  "old": "An apparatus is a device used for a particular purpose.",
+  "new": "The scientist used a special apparatus to measure the light."
+ },
+ {
+  "id": 3197,
+  "word_en": "sob",
+  "field": "example",
+  "old": "* I sobbed when my youngest daughter got married.",
+  "new": "I sobbed when my youngest daughter got married."
+ },
+ {
+  "id": 3203,
+  "word_en": "civilian",
+  "field": "definition",
+  "old": "1",
+  "new": "A civilian is someone who is not in the military."
+ },
+ {
+  "id": 3203,
+  "word_en": "civilian",
+  "field": "example",
+  "old": "A civilian is someone who is not in the military.",
+  "new": "The soldiers protected the civilians during the war."
+ },
+ {
+  "id": 3319,
+  "word_en": "underestimate",
+  "field": "example",
+  "old": "\\Ne lost the game because we underestimated the other team’s skill.",
+  "new": "We lost the game because we underestimated the other team’s skill."
+ },
+ {
+  "id": 3389,
+  "word_en": "intermediate",
+  "field": "definition",
+  "old": "If something is intermediate, then it is in the middle of two levels, places, ortimes.",
+  "new": "If something is intermediate, then it is in the middle of two levels, places, or times."
+ },
+ {
+  "id": 3548,
+  "word_en": "hectare",
+  "field": "definition",
+  "old": "A hectare is a unit of measure equal to 10, ooo square meters.",
+  "new": "A hectare is a unit of measure equal to 10,000 square meters."
+ },
+ {
+  "id": 3566,
+  "word_en": "dual",
+  "field": "definition",
+  "old": "!",
+  "new": "If something is dual, then it is made up of two parts."
+ },
+ {
+  "id": 3566,
+  "word_en": "dual",
+  "field": "example",
+  "old": "If something is dual, then it is made up of two parts.",
+  "new": "The car has dual controls, so the teacher can stop it."
+ },
+ {
+  "id": 3597,
+  "word_en": "peck",
+  "field": "word_uz",
+  "old": "lappak tosh",
+  "new": "cho'qilamoq"
+ },
+ {
+  "id": 3598,
+  "word_en": "pebble",
+  "field": "word_uz",
+  "old": "cho'qilamoq, cho'qilab yemoq",
+  "new": "mayda silliq tosh"
+ }
+]
