@@ -70,6 +70,13 @@ def _ensure_schema():
                 "ALTER TABLE users ADD COLUMN IF NOT EXISTS last_push_slot VARCHAR"))
             conn.execute(text(
                 "ALTER TABLE devices ADD COLUMN IF NOT EXISTS locale VARCHAR"))
+            # Seriyani tiklash
+            conn.execute(text(
+                "ALTER TABLE users ADD COLUMN IF NOT EXISTS lost_streak INTEGER"))
+            conn.execute(text(
+                "ALTER TABLE users ADD COLUMN IF NOT EXISTS lost_streak_date VARCHAR"))
+            conn.execute(text(
+                "ALTER TABLE users ADD COLUMN IF NOT EXISTS lost_streak_bridge INTEGER"))
             # Leaderboard: haftalik/umumiy "yodlangan so'zlar" so'rovi tez bo'lishi uchun
             conn.execute(text(
                 "CREATE INDEX IF NOT EXISTS ix_word_learned_user_date "

@@ -91,7 +91,7 @@ check("hali mashq qilmagan, ro'yxat sanasi noma'lum -> yo'q", dec(U(None), 19) i
 
 # --- 2. Matnlar -------------------------------------------------------------
 print("\n2) Matnlar — to'liqlik va almashish")
-params = {"streak": 9, "due": 14}
+params = {"streak": 9, "due": 14, "lost": 15, "days": 3}
 for cat, langs in rt.TEXTS.items():
     check(f"{cat}: uz/ru/en bor", set(langs) == set(rt.SUPPORTED), set(langs))
     counts = {len(v) for v in langs.values()}

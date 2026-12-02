@@ -18,6 +18,8 @@ from sqlalchemy.orm import Session
 
 import srs
 import xp
+import streak_repair
+from datetime import date as _date, datetime as _datetime, timezone as _tz
 from auth import get_current_user
 from database import get_db
 from models import Book, Unit, UnitCompletion, User, UserWord, Word, WordLearnedEvent
@@ -25,6 +27,13 @@ from gapfill import build_gap
 from quiz_routes import pick_distractors
 from schemes import ReviewSubmitModel
 from streak import close_day
+
+
+def _parse_local(local_date):
+    try:
+        return _date.fromisoformat(local_date)
+    except (TypeError, ValueError):
+        return _datetime.now(_tz.utc).date()
 
 review_router = APIRouter(
     prefix='/reviews'
@@ -763,5 +772,6 @@ def get_stats(
         "current_streak": user.current_streak or 0,
         "longest_streak": user.longest_streak or 0,
         "streak_freezes": user.streak_freezes or 0,
+        "streak_repair": streak_repair.offer(db, user, _parse_local(local_date)),
         "xp": xp.summary(db, user),
     })

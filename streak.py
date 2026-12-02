@@ -2,6 +2,7 @@ from datetime import date, timedelta
 
 from sqlalchemy.orm import Session
 
+import streak_repair
 from models import StreakDay, StreakFreezeLog, User
 
 # Kunni "yopish" uchun minimal foiz (Bosqich 1 qarori)
@@ -111,7 +112,9 @@ def close_day(db: Session, user: User, local_date: str, source: str, score: int)
                 increased = True
                 freeze_used = True
             else:
-                # Muzlatgich yetmadi (yoki tanaffus juda katta) — uzildi
+                # Muzlatgich yetmadi (yoki tanaffus juda katta) — uzildi.
+                # Eski seriyani eslab qolamiz: tiklash imkoniyati beriladi.
+                streak_repair.record_break(user, user.current_streak or 0, last)
                 user.current_streak = 1
                 increased = True
         else:

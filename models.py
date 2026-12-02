@@ -31,6 +31,10 @@ class User(Base):
     last_active_date = Column(String, nullable=True)  # local sana, ISO "YYYY-MM-DD"
     # Oxirgi push slot'i "YYYY-MM-DD:HH" (mahalliy) — takror yubormaslik uchun
     last_push_slot = Column(String, nullable=True)
+    # Uzilgan seriya (tiklash uchun) — streak_repair.py ga qarang
+    lost_streak = Column(Integer, nullable=True)
+    lost_streak_date = Column(String, nullable=True)   # eski seriyaning oxirgi faol kuni
+    lost_streak_bridge = Column(Integer, nullable=True)
 
     # Streak muzlatgichi (streak freeze) — o'tkazib yuborilgan kunни "yopib"
     # streakni saqlaydi. Reklama (rewarded ad) ko'rib topiladi. Mavjud bazaga
@@ -73,6 +77,17 @@ class StreakDay(Base):
     __table_args__ = (
         UniqueConstraint('user_id', 'local_date', name='uq_user_localdate'),
     )
+
+
+class StreakRepairLog(Base):
+    """Seriya tiklangan har bir hodisa — oylik cheklov va audit uchun."""
+    __tablename__ = 'streak_repair_logs'
+    id = Column(Integer, primary_key=True)
+    user_id = Column(Integer, ForeignKey('users.id'), index=True)
+    local_date = Column(String, index=True)
+    lost_streak = Column(Integer)
+    restored_streak = Column(Integer)
+    created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
 
 
 class StreakFreezeLog(Base):

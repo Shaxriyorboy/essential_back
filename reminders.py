@@ -13,6 +13,9 @@ Qoidalar (foydalanuvchining MAHALLIY vaqti bo'yicha):
 - 2–30 kun kirmagan     → faqat belgilangan kunlarda (2,3,5,7,10,14,21,30),
                           19:00 da bitta "sizni sog'indik". 30 kundan keyin
                           to'xtaymiz — spam ilovani o'chirishga olib keladi.
+- Seriya uzilgan, tiklash mumkin → 19:00 da tiklash taklifi (1-kun, toq
+                          kunlar, oxirgi kun "faqat bugun"); shu muddatda
+                          boshqa winback yuborilmaydi.
 - Hali umuman mashq qilmagan → ro'yxatdan keyingi 1,2,4,7-kunlari 19:00 da.
 """
 import os
@@ -29,6 +32,7 @@ except ImportError:  # pragma: no cover
 from sqlalchemy import func, or_, update
 
 import push
+import streak_repair
 import reminder_texts
 from models import Device, User, UserWord
 
@@ -80,11 +84,11 @@ def due_count(db, user_id: int, local_date: str) -> int:
     ) or 0
 
 
-def decide(user, today: date, hour: int, registered_on, due_fn):
+def decide(user, today: date, hour: int, registered_on, due_fn, repair_fn=None):
     """Bu soatda shu foydalanuvchiga nima yuborish kerak.
 
-    Qaytadi: (kategoriya, params) yoki None. `due_fn()` faqat kerak bo'lganda
-    chaqiriladi (ortiqcha DB so'rovi bo'lmasin).
+    Qaytadi: (kategoriya, params) yoki None. `due_fn()` / `repair_fn()` faqat
+    kerak bo'lganda chaqiriladi (ortiqcha DB so'rovi bo'lmasin).
     """
     last = _parse_date(user.last_active_date)
 
@@ -113,6 +117,15 @@ def decide(user, today: date, hour: int, registered_on, due_fn):
 
     if hour != DAILY_HOUR:
         return None
+
+    # Seriya uzilgan, lekin tiklash mumkin — tiklash muddati davomida
+    # FAQAT tiklash xabarlari (belgilangan kunlarda), boshqa winback yo'q.
+    repair = repair_fn() if (repair_fn and streak >= streak_repair.MIN_STREAK) else None
+    if repair:
+        if repair["offer_day"] not in streak_repair.push_days(repair["window_days"]):
+            return None
+        cat = "streak_repair_last" if repair["last_chance"] else "streak_repair"
+        return (cat, {"lost": repair["lost_streak"], "days": repair["days_left"]})
 
     if gap == 1:
         due = due_fn()
@@ -172,12 +185,15 @@ def run_reminders(db, now_utc=None, force_category=None) -> dict:
 
         if force_category:
             decision = (force_category, {"streak": user.current_streak or 1,
-                                         "due": due_count(db, user_id, local_date) or 5})
+                                         "due": due_count(db, user_id, local_date) or 5,
+                                         "lost": user.current_streak or 10,
+                                         "days": 2})
         else:
             first = min((d.created_at for d in devs if d.created_at), default=None)
             registered_on = first.date() if first else None
             decision = decide(user, today, now_local.hour, registered_on,
-                              lambda: due_count(db, user_id, local_date))
+                              lambda: due_count(db, user_id, local_date),
+                              lambda: streak_repair.offer(db, user, today))
         if decision is None:
             stats["skipped"] += 1
             continue

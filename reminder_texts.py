@@ -36,6 +36,42 @@ TEXTS = {
             ("🔥 Joining us today?", "Streak: {streak} days. There's still time before midnight — 5 minutes."),
         ],
     },
+    # Seriya uzildi, lekin tiklash mumkin ({lost} — eski seriya, {days} — qolgan kun).
+    "streak_repair": {
+        "uz": [
+            ("💔 {lost} kunlik seriyangiz uzildi", "Lekin hali kech emas — uni tiklab olishingiz mumkin. Ilovani oching!"),
+            ("🔥 Seriyangizni qaytarib oling!", "{lost} kunlik mehnat bekorga ketmasin. Tiklash uchun {days} kun bor."),
+            ("🛟 Seriyani qutqarish imkoniyati", "{lost} kunlik seriyangizni tiklab, davom ettirsangiz bo'ladi."),
+        ],
+        "ru": [
+            ("💔 Серия из {lost} дн. прервалась", "Но ещё не поздно — её можно восстановить. Откройте приложение!"),
+            ("🔥 Верните свою серию!", "Не теряйте {lost} дн. труда. На восстановление есть {days} дн."),
+            ("🛟 Шанс спасти серию", "Восстановите серию из {lost} дн. и продолжайте."),
+        ],
+        "en": [
+            ("💔 Your {lost}-day streak broke", "But it's not too late — you can restore it. Open the app!"),
+            ("🔥 Get your streak back!", "Don't lose {lost} days of work. You have {days} days to restore it."),
+            ("🛟 A chance to save your streak", "Restore your {lost}-day streak and keep going."),
+        ],
+    },
+    # Tiklashning oxirgi kuni.
+    "streak_repair_last": {
+        "uz": [
+            ("⏰ Faqat bugun!", "{lost} kunlik seriyangizni tiklashning oxirgi imkoniyati. Ertaga kech bo'ladi."),
+            ("🔥 Oxirgi imkoniyat", "Bugun tiklamasangiz, {lost} kunlik seriya butunlay yo'qoladi."),
+            ("💔 {lost} kun — abadiy yo'qolishiga oz qoldi", "Faqat bugun tiklash mumkin. Bir daqiqa ajrating!"),
+        ],
+        "ru": [
+            ("⏰ Только сегодня!", "Последний шанс восстановить серию из {lost} дн. Завтра будет поздно."),
+            ("🔥 Последний шанс", "Не восстановите сегодня — серия из {lost} дн. исчезнет навсегда."),
+            ("💔 {lost} дн. вот-вот пропадут", "Восстановить можно только сегодня. Уделите минуту!"),
+        ],
+        "en": [
+            ("⏰ Today only!", "Last chance to restore your {lost}-day streak. Tomorrow will be too late."),
+            ("🔥 Last chance", "If you don't restore it today, your {lost}-day streak is gone for good."),
+            ("💔 {lost} days about to vanish", "You can only restore it today. Take a minute!"),
+        ],
+    },
     # Seriya xavf ostida, lekin muzlatgich bor — yumshoqroq.
     "streak_risk_freeze": {
         "uz": [
