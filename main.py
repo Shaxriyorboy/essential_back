@@ -17,7 +17,8 @@ from leaderboard_routes import leaderboard_router
 from xp_routes import xp_router
 from placement_routes import placement_router
 from telegram_routes import telegram_router, ensure_webhook
-from database import Base, engine
+from database import Base, engine, SessionLocal
+import reminders
 from mnemonic_seed import seed_mnemonics
 from content_fixes import apply_content_fixes
 from sqlalchemy import text
@@ -64,6 +65,11 @@ def _ensure_schema():
             # XP (tajriba ballari) keshi
             conn.execute(text(
                 "ALTER TABLE users ADD COLUMN IF NOT EXISTS xp INTEGER DEFAULT 0"))
+            # Push eslatmalari: takror yubormaslik slot'i va qurilma tili
+            conn.execute(text(
+                "ALTER TABLE users ADD COLUMN IF NOT EXISTS last_push_slot VARCHAR"))
+            conn.execute(text(
+                "ALTER TABLE devices ADD COLUMN IF NOT EXISTS locale VARCHAR"))
             # Leaderboard: haftalik/umumiy "yodlangan so'zlar" so'rovi tez bo'lishi uchun
             conn.execute(text(
                 "CREATE INDEX IF NOT EXISTS ix_word_learned_user_date "
@@ -136,6 +142,8 @@ app.include_router(telegram_router)
 def _on_startup():
     # Telegram webhook'ni Render URL'iga avtomatik ulaydi (token bo'lsa).
     ensure_webhook()
+    # Push eslatmalari — tashqi cron kerak emas, server o'zi har 10 daqiqada tekshiradi.
+    reminders.start_scheduler(SessionLocal)
 
 
 @app.get("/")

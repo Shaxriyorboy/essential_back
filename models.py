@@ -29,6 +29,8 @@ class User(Base):
     current_streak = Column(Integer, default=0)
     longest_streak = Column(Integer, default=0)
     last_active_date = Column(String, nullable=True)  # local sana, ISO "YYYY-MM-DD"
+    # Oxirgi push slot'i "YYYY-MM-DD:HH" (mahalliy) — takror yubormaslik uchun
+    last_push_slot = Column(String, nullable=True)
 
     # Streak muzlatgichi (streak freeze) — o'tkazib yuborilgan kunни "yopib"
     # streakni saqlaydi. Reklama (rewarded ad) ko'rib topiladi. Mavjud bazaga
@@ -124,6 +126,7 @@ class Device(Base):
     token = Column(String, unique=True, index=True)   # FCM registration token
     platform = Column(String, nullable=True)          # "android" | "ios"
     timezone = Column(String, nullable=True)          # IANA zona, masalan "Asia/Tashkent"
+    locale = Column(String, nullable=True)            # push matni tili: uz | ru | en
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
     updated_at = Column(
         DateTime,

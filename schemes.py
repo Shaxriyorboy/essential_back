@@ -67,6 +67,7 @@ class DeviceRegisterModel(BaseModel):
     token: str                          # FCM registration token
     platform: Optional[str] = None      # "android" | "ios"
     timezone: Optional[str] = None      # IANA zona, masalan "Asia/Tashkent"
+    locale: Optional[str] = None        # push matni tili: uz | ru | en
 
     class Config:
         json_schema_extra = {
