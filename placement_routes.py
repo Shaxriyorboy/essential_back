@@ -14,6 +14,8 @@ from fastapi.encoders import jsonable_encoder
 from sqlalchemy.orm import Session
 
 import srs
+import word_i18n
+from word_i18n import request_lang
 from auth import get_current_user
 from database import get_db
 from models import Book, Unit, User, Word
@@ -35,6 +37,7 @@ def _ok(message: str, data):
 def get_placement_test(
     db: Session = Depends(get_db),
     user: User = Depends(get_current_user),
+    lang: str = Depends(request_lang),
 ):
     """Har kitobdan bir nechta so'z — jami kamida `MIN_QUESTIONS` ta savol.
 
@@ -68,6 +71,7 @@ def get_placement_test(
         if not pool:
             continue
         picked = random.sample(pool, min(per_book, len(pool)))
+        tmap = word_i18n.translations(db, [x.id for x in picked], lang)
         for w in picked:
             distractor_pool = [
                 x for x in all_words
@@ -80,7 +84,7 @@ def get_placement_test(
             questions.append({
                 'word_id': w.id,
                 'book_id': b.id,
-                'prompt': w.word_uz,
+                'prompt': word_i18n.localized(w, tmap)[0],
                 'options': options,
             })
 

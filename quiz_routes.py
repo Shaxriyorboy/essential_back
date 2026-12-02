@@ -1,4 +1,6 @@
 import random
+import word_i18n
+from word_i18n import request_lang
 from fastapi import Depends, HTTPException, APIRouter
 from fastapi.encoders import jsonable_encoder
 from sqlalchemy.orm import Session
@@ -39,7 +41,7 @@ def pick_distractors(word: Word, pool: list, n: int = 3) -> list:
     return [w.word_en for w in chosen]
 
 
-def build_question(word: Word, all_words: list, options_count: int = 4):
+def build_question(word: Word, all_words: list, options_count: int = 4, tmap=None):
     """Bitta so'z uchun savol va variantlar tuzadi"""
     correct_answer = word.word_en
 
@@ -48,14 +50,15 @@ def build_question(word: Word, all_words: list, options_count: int = 4):
 
     return {
         "id": word.id,
-        "question": word.word_uz,
+        "question": word_i18n.localized(word, tmap or {})[0],
         "options": options,
         "correct": correct_answer
     }
 
 
 @quiz_router.get("/book/{book_id}")
-def get_book_quiz(book_id: int, count: int = 10, db: Session = Depends(get_db)):
+def get_book_quiz(book_id: int, count: int = 10, db: Session = Depends(get_db),
+                  lang: str = Depends(request_lang)):
     # Shu book'ga tegishli unitlarni topamiz
     units = db.query(Unit).filter(Unit.book_id == book_id).all()
     if not units:
@@ -67,24 +70,27 @@ def get_book_quiz(book_id: int, count: int = 10, db: Session = Depends(get_db)):
         raise HTTPException(status_code=404, detail="Kitob bo‘yicha so‘zlar topilmadi")
 
     selected = random.sample(words, min(count, len(words)))
+    tmap = word_i18n.translations(db, [w.id for w in selected], lang)
     return jsonable_encoder({
         "success": True,
         "status_code": 200,
-        "data": [build_question(w, words) for w in selected]
+        "data": [build_question(w, words, tmap=tmap) for w in selected]
     })
 
 
 @quiz_router.get("/unit/{unit_id}")
-def get_unit_quiz(unit_id: int, count: int = 10, db: Session = Depends(get_db)):
+def get_unit_quiz(unit_id: int, count: int = 10, db: Session = Depends(get_db),
+                  lang: str = Depends(request_lang)):
     words = db.query(Word).filter(Word.unit_id == unit_id).all()
     if not words:
         raise HTTPException(status_code=404, detail="Unit bo‘yicha so‘zlar topilmadi")
 
     selected = random.sample(words, min(count, len(words)))
+    tmap = word_i18n.translations(db, [w.id for w in selected], lang)
     return jsonable_encoder({
         "success": True,
         "status_code": 200,
-        "data": [build_question(w, words) for w in selected]
+        "data": [build_question(w, words, tmap=tmap) for w in selected]
     })
 
 

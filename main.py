@@ -21,6 +21,7 @@ from database import Base, engine, SessionLocal
 import reminders
 from mnemonic_seed import seed_mnemonics
 from content_fixes import apply_content_fixes
+from word_i18n import i18n_router, seed_translations
 from sqlalchemy import text
 
 app = FastAPI()
@@ -124,11 +125,13 @@ Base.metadata.create_all(bind=engine)
 _ensure_schema()
 seed_mnemonics(engine)
 apply_content_fixes(engine)
+seed_translations(engine)
 
 app.include_router(auth_router)
 app.include_router(book_router)
 app.include_router(unit_router)
 app.include_router(word_router)
+app.include_router(i18n_router)
 app.include_router(quiz_router)
 app.include_router(stats_router)
 app.include_router(data_router)

@@ -1,4 +1,6 @@
 from fastapi import APIRouter, Depends, HTTPException
+import word_i18n
+from word_i18n import request_lang
 from fastapi.encoders import jsonable_encoder
 from sqlalchemy.orm import Session
 from schemes import WordModel
@@ -30,8 +32,13 @@ def _user_annotations(db: Session, user, word_ids):
     return fav_ids, comment_map
 
 
-def _word_dict(word, fav_ids, comment_map):
-    """So'zni JSON'ga aylantiradi — isFavorite/comment PER-USER."""
+def _word_dict(word, fav_ids, comment_map, tmap=None):
+    """So'zni JSON'ga aylantiradi — isFavorite/comment PER-USER.
+
+    `translation`/`mnemonic` — foydalanuvchi tilida (word_i18n); `word_uz`
+    eski ilovalar uchun o'zgarmaydi.
+    """
+    translation, mnemonic, lang = word_i18n.localized(word, tmap or {})
     return {
         'id': word.id,
         'word_en': word.word_en,
@@ -43,7 +50,9 @@ def _word_dict(word, fav_ids, comment_map):
         'word_classes': word.word_classes,
         'isFavorite': word.id in fav_ids,
         'unit_id': word.unit_id,
-        'mnemonic': word.mnemonic,
+        'mnemonic': mnemonic,
+        'translation': translation,
+        'translation_lang': lang,
     }
 
 
@@ -124,6 +133,7 @@ async def delete_word(id: int, db: Session = Depends(get_db)):
 async def get_favorite_words(
     db: Session = Depends(get_db),
     user: User = Depends(get_current_user_optional),
+    lang: str = Depends(request_lang),
 ):
     """Joriy foydalanuvchining saralangan so'zlari (per-user)."""
     if user is None:
@@ -141,12 +151,13 @@ async def get_favorite_words(
     words = db.query(Word).filter(Word.id.in_(fav_word_ids)).order_by(Word.id).all()
     fav_ids = set(fav_word_ids)
     _, comment_map = _user_annotations(db, user, fav_word_ids)
+    tmap = word_i18n.translations(db, fav_word_ids, lang)
 
     return jsonable_encoder({
         'success': True,
         'code': 200,
         'message': 'Hammasi yaxshi',
-        'data': [_word_dict(w, fav_ids, comment_map) for w in words],
+        'data': [_word_dict(w, fav_ids, comment_map, tmap) for w in words],
     })
 
 
@@ -155,6 +166,7 @@ async def get_unit_words(
     unit_id: int,
     db: Session = Depends(get_db),
     user: User = Depends(get_current_user_optional),
+    lang: str = Depends(request_lang),
 ):
     """Unit so'zlari. isFavorite/comment — PER-USER (login bo'lsa). Login
     bo'lmasa so'zlar baribir ko'rinadi (isFavorite=false, comment='')."""
@@ -170,12 +182,13 @@ async def get_unit_words(
     words = db.query(Word).filter(Word.unit_id == unit_id).order_by(
         Word.unit_id, Word.id).all()
     fav_ids, comment_map = _user_annotations(db, user, [w.id for w in words])
+    tmap = word_i18n.translations(db, [w.id for w in words], lang)
 
     return jsonable_encoder({
         'success': True,
         'code': 200,
         'message': 'Hammasi yaxshi',
-        'data': [_word_dict(w, fav_ids, comment_map) for w in words],
+        'data': [_word_dict(w, fav_ids, comment_map, tmap) for w in words],
     })
 
 

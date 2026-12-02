@@ -19,6 +19,8 @@ from sqlalchemy.orm import Session
 import srs
 import xp
 import streak_repair
+import word_i18n
+from word_i18n import request_lang
 from datetime import date as _date, datetime as _datetime, timezone as _tz
 from auth import get_current_user
 from database import get_db
@@ -61,7 +63,7 @@ def _ok(message: str, data):
 
 # --- Navbat tuzish ---------------------------------------------------------
 
-def _build_item(stage: int, word: Word, pool: list) -> dict:
+def _build_item(stage: int, word: Word, pool: list, tmap=None) -> dict:
     """Bitta mashq elementini tuzadi.
 
     `word_en` HAR DOIM yuboriladi. Sabab: (1) javobdan keyin DARHOL feedback
@@ -82,6 +84,10 @@ def _build_item(stage: int, word: Word, pool: list) -> dict:
         "word_classes": word.word_classes,
         "example": word.example,
     }
+    # Foydalanuvchi tilidagi tarjima (word_i18n); `word_uz` eski ilovalar uchun.
+    translation, _mnemonic, lang = word_i18n.localized(word, tmap or {})
+    item["translation"] = translation
+    item["translation_lang"] = lang
 
     # MUHIM: bosqichga xos ma'lumot HAR DOIM yuboriladi, so'zning joriy
     # darajasidan qat'i nazar.
@@ -342,6 +348,7 @@ def get_session(
     book_id: int = Query(None, description="Ixtiyoriy: faqat shu kitobdan"),
     db: Session = Depends(get_db),
     user: User = Depends(get_current_user),
+    lang: str = Depends(request_lang),
 ):
     """Bir kunlik sessiya = BITTA UNIT, bosqichma-bosqich.
 
@@ -374,8 +381,9 @@ def get_session(
         .all()
     } if unit_words else {}
 
+    tmap = word_i18n.translations(db, [w.id for w in unit_words], lang)
     words = [
-        _build_item(stage_by_word.get(w.id, 0), w, pool)
+        _build_item(stage_by_word.get(w.id, 0), w, pool, tmap)
         for w in unit_words
     ]
 
@@ -399,8 +407,9 @@ def get_session(
     if due_unit_ids:
         for w in db.query(Word).filter(Word.unit_id.in_(due_unit_ids)).all():
             due_pool.setdefault(w.unit_id, []).append(w)
+    due_tmap = word_i18n.translations(db, [w.id for _uw, w in due_rows], lang)
     review_items = [
-        _build_item(uw.stage or 0, w, due_pool.get(w.unit_id, []))
+        _build_item(uw.stage or 0, w, due_pool.get(w.unit_id, []), due_tmap)
         for uw, w in due_rows
     ]
 

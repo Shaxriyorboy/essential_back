@@ -324,6 +324,20 @@ class Word(Base):
     mnemonic = Column(Text, nullable=True)
 
 
+class WordTranslation(Base):
+    """So'zning boshqa tildagi tarjimasi va mnemonikasi (word_i18n.py).
+
+    Manba til (o'zbek) `word` jadvalining o'zida. Har (so'z, til) uchun bitta qator.
+    """
+    __tablename__ = 'word_translations'
+    __table_args__ = (UniqueConstraint('word_id', 'lang', name='uq_word_translation'),)
+    id = Column(Integer, primary_key=True)
+    word_id = Column(Integer, ForeignKey('word.id', ondelete='CASCADE'), index=True)
+    lang = Column(String(8), index=True)
+    translation = Column(String)
+    mnemonic = Column(Text, nullable=True)
+
+
 class WordLearnedEvent(Base):
     """Foydalanuvchi biror so'zni birinchi marta "yodladi" (stage=4, erkin
     nutq/faol) darajasiga yetgan hodisa — leaderboard uchun.
